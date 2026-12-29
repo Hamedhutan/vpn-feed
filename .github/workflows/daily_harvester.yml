@@ -1,0 +1,47 @@
+name: Super Multi-Engine Daily Harvester (HUTAN v32)
+
+on:
+  schedule:
+    # اجرای خودکار هر ۴ ساعت یک‌بار (۶ بار در شبانه‌روز، همه‌روزه)
+    - cron: '20 */4 * * *'
+  workflow_dispatch:
+    inputs:
+      extra_query:
+        description: 'کلیدواژه اختیاری اضافی برای جستجوی منابع تازه (مثلاً vless reality iran)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-harvester
+  cancel-in-progress: false
+
+jobs:
+  harvest_daily_sources:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Crawl Public Free VPN Websites, Clash/Sing-box & Hunt Fresh Daily Sources
+        run: python3 daily_harvester.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          WORKER_URL: ${{ secrets.WORKER_URL }}
+          HARVEST_QUERY: ${{ github.event.inputs.extra_query }}
+
+      - name: Commit Verified Daily Banks & Fresh Sources
+        run: |
+          git config user.name "hutan-daily-harvester[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          mkdir -p daily_feeds
+          touch discovered_sources.json sources.txt daily_harvester_report.json
+          git add daily_feeds discovered_sources.json sources.txt daily_harvester_report.json
+          if ! git diff --staged --quiet; then
+            git commit -m "Super Daily Harvester (v32): fresh web + Clash/Sing-box + multi-source verified banks"
+            git pull --rebase --autostash -X theirs || true
+            git push || (git pull --rebase --autostash -X theirs && git push)
+          fi
