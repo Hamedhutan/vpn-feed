@@ -36,3 +36,76 @@ TG:irmartin
 TG:v2ray_free_conf
 TG:VlessConfig
 TG:Reality_V2ray
+
+# === AUTO-DAILY-HARVESTER-START (مدیریت خودکار روزانه - دستی ویرایش نشود) ===
+# آخرین بروزرسانی خودکار روزانه (وبسایت‌های معتبر + Clash/Sing-box + خزنده): 2026-12-29 23:49 UTC
+# --- مخازن تجمیعی و تست‌شده روزانه از وبسایت‌های معتبر جهانی ---
+IRAN:https://raw.githubusercontent.com/Hamedhutan/vpn-feed/main/daily_feeds/iran.txt
+US:https://raw.githubusercontent.com/Hamedhutan/vpn-feed/main/daily_feeds/us.txt
+GAME:https://raw.githubusercontent.com/Hamedhutan/vpn-feed/main/daily_feeds/gaming.txt
+https://raw.githubusercontent.com/Hamedhutan/vpn-feed/main/daily_feeds/general.txt
+# --- منابع تازه روزانه ایران ---
+IRAN:https://raw.githubusercontent.com/0xAKIRAVX/DNC-VPN/main/sub.txt
+IRAN:https://raw.githubusercontent.com/0xAKIRAVX/DNC-VPN/main/sub-extra.txt
+IRAN:https://raw.githubusercontent.com/fifthidea/TGConfeX/main/sub/decoded-base64.txt
+IRAN:https://raw.githubusercontent.com/fifthidea/TGConfeX/main/sub/decoded-plaintext.txt
+IRAN:https://raw.githubusercontent.com/fifthidea/TGConfeX/main/sub/ir-actual-base64.txt
+IRAN:https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-base64.txt
+IRAN:https://raw.githubusercontent.com/miladtahanian/Config-Collector/main/mixed_iran.txt
+# --- منابع تازه روزانه آمریکا (AI) ---
+US:https://node.freev2raynode.com/uploads/2026/12/2-20261228.txt
+US:https://node.freeclashnode.com/uploads/2026/12/2-20261229.txt
+US:https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_SS_WEAK_DPI_RUS.txt
+# --- منابع تازه روزانه گیمینگ اروپا ---
+GAME:https://windowsclashnode.github.io/uploads/2026/12/2-20261213.txt
+GAME:https://node.clashnode.cc/uploads/2026/12/3-20261228.txt
+GAME:https://node.clashnode.cc/uploads/2026/12/3-20261229.txt
+# --- منابع تازه روزانه عمومی ---
+https://raw.githubusercontent.com/arg9244/V2R-Subs/HEAD/subs/1000/032.txt
+https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs_plain.txt
+https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt
+https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/base64/subs/sub15.txt
+https://v2raytuijian.github.io/uploads/2026/12/3-20261206.txt
+https://node.clashnode.cc/uploads/2026/12/0-20261228.txt
+https://v2raytuijian.github.io/uploads/2026/11/4-20261110.txt
+https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_SS+All_RUS.txt
+https://raw.githubusercontent.com/drmikecrypto/PulseConfigs/HEAD/verified/configs.txt
+https://v2raytuijian.github.io/uploads/2026/11/2-20261110.txt
+https://raw.githubusercontent.com/pekanshowroom-arch/v2ray-best10/refs/heads/main/output/sub-all-base64.txt
+https://raw.githubusercontent.com/w1770946466/Auto_proxy/refs/heads/main/Long_term_subscription6
+https://v2raytuijian.github.io/uploads/2026/11/1-20261110.txt
+https://raw.githubusercontent.com/heliataromi/ConfigHub/subscription/ss.txt
+https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Protocols/shadowsocks.txt
+https://raw.githubusercontent.com/amirkma/proxykma/main/mix.txt
+https://raw.githubusercontent.com/mirrorrepomagic/free-v2ray-public-list/main/V2Ray-Config-By-EbraSha-All-Type.txt
+https://raw.githubusercontent.com/rzashakeri/v2ray-configs/main/configs/all_base64.txt
+https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/Splitted-By_Protocol/ss.txt
+https://raw.githubusercontent.com/ProblemTheCode/SylphNet-public/main/sub/sub.txt
+https://raw.githubusercontent.com/ProblemTheCode/SylphNet-public/main/sub/sub_plain.txt
+https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/all_configs.txt
+https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_configs.txt
+https://raw.githubusercontent.com/Mehinator/Derafsh/main/derafsh_servers.txt
+https://raw.githubusercontent.com/Mehinator/Derafsh/main/derafsh_sub.txt
+https://raw.githubusercontent.com/SeyedZellollahi/V2ray-Collector/main/all_configs.txt
+https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/main/Z.txt
+https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.base64.txt
+https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.txt
+https://raw.githubusercontent.com/LeilaoMi/AutoMergePublicNodes-Optimized/main/output/global.txt
+https://raw.githubusercontent.com/Argh94/Proxy-List/main/All_Config.txt
+https://raw.githubusercontent.com/Egor09390/v2ray-all-authors-sub/main/all_16_direct.txt
+https://raw.githubusercontent.com/Egor09390/v2ray-all-authors-sub/main/all_configs.txt
+https://raw.githubusercontent.com/mirrorrepomagic/free-v2ray-public-list/main/V2Ray-Config-By-EbraSha.txt
+https://raw.githubusercontent.com/rzashakeri/v2ray-configs/main/configs/all.txt
+https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs_base64.txt
+https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt
+https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS_mobile.txt
+https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/grpc.txt
+https://raw.githubusercontent.com/penij/v2ray/main/PenVPNAll.txt
+# --- کانال‌های تازه روزانه تلگرام ---
+TG:v2ray_configs_pool
+TG:configshub
+TG:V2RayRootFree
+TG:V2RootConfigPilot
+TG:Farah_VPN
+TG:meliproxyy
+# === AUTO-DAILY-HARVESTER-END ===
