@@ -6,7 +6,7 @@
       "repo": "SoliSpirit/SolVPN",
       "found": 386,
       "added_at": 1798549487,
-      "last_ok": 1798549487,
+      "last_ok": 1798549625,
       "fails": 0,
       "score": 70.0
     },
@@ -14,7 +14,7 @@
       "repo": "SoliSpirit/SolVPN",
       "found": 201,
       "added_at": 1798549487,
-      "last_ok": 1798549487,
+      "last_ok": 1798549625,
       "fails": 0,
       "score": 70.0
     },
@@ -22,7 +22,7 @@
       "repo": "amirkma/proxykma",
       "found": 300,
       "added_at": 1798549487,
-      "last_ok": 1798549487,
+      "last_ok": 1798549625,
       "fails": 0,
       "score": 70.0
     },
@@ -30,7 +30,7 @@
       "repo": "penij/v2ray",
       "found": 30,
       "added_at": 1798549487,
-      "last_ok": 1798549487,
+      "last_ok": 1798549625,
       "fails": 0,
       "score": 70.0
     },
@@ -38,15 +38,15 @@
       "repo": "penij/v2ray",
       "found": 100,
       "added_at": 1798549487,
-      "last_ok": 1798549487,
+      "last_ok": 1798549625,
       "fails": 0,
       "score": 70.0
     },
     "https://raw.githubusercontent.com/mirrorrepomagic/free-v2ray-public-list/main/V2Ray-Config-By-EbraSha-All-Type.txt": {
       "repo": "mirrorrepomagic/free-v2ray-public-list",
-      "found": 16420,
+      "found": 12265,
       "added_at": 1798549487,
-      "last_ok": 1798549487,
+      "last_ok": 1798549625,
       "fails": 0,
       "score": 70.0
     },
@@ -54,7 +54,7 @@
       "repo": "mirrorrepomagic/free-v2ray-public-list",
       "found": 168,
       "added_at": 1798549487,
-      "last_ok": 1798549487,
+      "last_ok": 1798549625,
       "fails": 0,
       "score": 70.0
     },
@@ -62,7 +62,7 @@
       "repo": "tohidmi/free-v2ray-configs",
       "found": 200,
       "added_at": 1798549487,
-      "last_ok": 1798549487,
+      "last_ok": 1798549625,
       "fails": 0,
       "score": 70.0
     },
@@ -70,7 +70,7 @@
       "repo": "tohidmi/free-v2ray-configs",
       "found": 200,
       "added_at": 1798549487,
-      "last_ok": 1798549487,
+      "last_ok": 1798549625,
       "fails": 0,
       "score": 70.0
     },
@@ -78,7 +78,7 @@
       "repo": "MohammadBahemmat/V2ray-Collector",
       "found": 23,
       "added_at": 1798549487,
-      "last_ok": 1798549487,
+      "last_ok": 1798549625,
       "fails": 0,
       "score": 70.0
     },
@@ -86,7 +86,7 @@
       "repo": "MohammadBahemmat/V2ray-Collector",
       "found": 803,
       "added_at": 1798549487,
-      "last_ok": 1798549487,
+      "last_ok": 1798549625,
       "fails": 0,
       "score": 70.0
     },
@@ -94,7 +94,7 @@
       "repo": "rzashakeri/v2ray-configs",
       "found": 96,
       "added_at": 1798549487,
-      "last_ok": 1798549487,
+      "last_ok": 1798549625,
       "fails": 0,
       "score": 70.0
     },
@@ -121,6 +121,118 @@
       "last_ok": 1798549487,
       "fails": 0,
       "score": 70.0
+    },
+    "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs_base64.txt": {
+      "repo": "github:AmirVoid12/Free-Configs (1★) Free, health-checked v2ray/Xray subscriptions, rebuilt daily",
+      "found": 245,
+      "added_at": 1798549625,
+      "last_ok": 1798549625,
+      "fails": 0,
+      "score": 98.0,
+      "category": "general",
+      "added_by": "ai_scout_v31 (heuristic-fallback)",
+      "ai_confidence": 98,
+      "ai_reason_fa": "تایید شد: 245 کانفیگ امن، نرخ زنده 100٪ (میانه 139ms)، تنوع 110 زیرشبکه و 60٪ سرور جدید.",
+      "alive_rate": 1.0,
+      "median_rtt_ms": 139
+    },
+    "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs_plain.txt": {
+      "repo": "github:AmirVoid12/Free-Configs (1★) Free, health-checked v2ray/Xray subscriptions, rebuilt daily",
+      "found": 245,
+      "added_at": 1798549625,
+      "last_ok": 1798549625,
+      "fails": 0,
+      "score": 98.0,
+      "category": "general",
+      "added_by": "ai_scout_v31 (heuristic-fallback)",
+      "ai_confidence": 98,
+      "ai_reason_fa": "تایید شد: 245 کانفیگ امن، نرخ زنده 100٪ (میانه 121ms)، تنوع 110 زیرشبکه و 60٪ سرور جدید.",
+      "alive_rate": 1.0,
+      "median_rtt_ms": 121
+    },
+    "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt": {
+      "repo": "github:AmirVoid12/Free-Configs (1★) Free, health-checked v2ray/Xray subscriptions, rebuilt daily",
+      "found": 245,
+      "added_at": 1798549625,
+      "last_ok": 1798549625,
+      "fails": 0,
+      "score": 97.6,
+      "category": "general",
+      "added_by": "ai_scout_v31 (heuristic-fallback)",
+      "ai_confidence": 98,
+      "ai_reason_fa": "تایید شد: 245 کانفیگ امن، نرخ زنده 97٪ (میانه 134ms)، تنوع 110 زیرشبکه و 60٪ سرور جدید.",
+      "alive_rate": 0.971,
+      "median_rtt_ms": 134
+    },
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt": {
+      "repo": "github:igareck/vpn-configs-for-russia (10220★) 🗽Бесплатные и проверенные VPN/Tor конфигурации, работающие в",
+      "found": 48,
+      "added_at": 1798549625,
+      "last_ok": 1798549625,
+      "fails": 0,
+      "score": 98.0,
+      "category": "general",
+      "added_by": "ai_scout_v31 (heuristic-fallback)",
+      "ai_confidence": 98,
+      "ai_reason_fa": "تایید شد: 48 کانفیگ امن، نرخ زنده 100٪ (میانه 9ms)، تنوع 42 زیرشبکه و 54٪ سرور جدید.",
+      "alive_rate": 1.0,
+      "median_rtt_ms": 9
+    },
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_SS_WEAK_DPI_RUS.txt": {
+      "repo": "github:igareck/vpn-configs-for-russia (10220★) 🗽Бесплатные и проверенные VPN/Tor конфигурации, работающие в",
+      "found": 21,
+      "added_at": 1798549625,
+      "last_ok": 1798549625,
+      "fails": 0,
+      "score": 90.3,
+      "category": "us",
+      "added_by": "ai_scout_v31 (heuristic-fallback)",
+      "ai_confidence": 87,
+      "ai_reason_fa": "تایید شد: 21 کانفیگ امن، نرخ زنده 95٪ (میانه 48ms)، تنوع 15 زیرشبکه و 76٪ سرور جدید.",
+      "alive_rate": 0.952,
+      "median_rtt_ms": 48
+    },
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS_mobile.txt": {
+      "repo": "github:igareck/vpn-configs-for-russia (10220★) 🗽Бесплатные и проверенные VPN/Tor конфигурации, работающие в",
+      "found": 55,
+      "added_at": 1798549625,
+      "last_ok": 1798549625,
+      "fails": 0,
+      "score": 98.0,
+      "category": "general",
+      "added_by": "ai_scout_v31 (heuristic-fallback)",
+      "ai_confidence": 98,
+      "ai_reason_fa": "تایید شد: 55 کانفیگ امن، نرخ زنده 100٪ (میانه 14ms)، تنوع 49 زیرشبکه و 47٪ سرور جدید.",
+      "alive_rate": 1.0,
+      "median_rtt_ms": 14
+    },
+    "https://raw.githubusercontent.com/miladtahanian/Config-Collector/main/mixed_iran.txt": {
+      "repo": "github:miladtahanian/Config-Collector (54★) V2Ray Config collector from various telegram channels",
+      "found": 355,
+      "added_at": 1798549625,
+      "last_ok": 1798549625,
+      "fails": 0,
+      "score": 94.2,
+      "category": "iran",
+      "added_by": "ai_scout_v31 (heuristic-fallback)",
+      "ai_confidence": 96,
+      "ai_reason_fa": "تایید شد: 355 کانفیگ امن، نرخ زنده 91٪ (میانه 128ms)، تنوع 264 زیرشبکه و 44٪ سرور جدید.",
+      "alive_rate": 0.914,
+      "median_rtt_ms": 128
+    },
+    "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/shadowsocks.txt": {
+      "repo": "github:0xRadikal/Free-v2ray-Configs (1057★) 🔒 Free V2Ray configs auto-updated every 15m | VLESS, VMess, ",
+      "found": 483,
+      "added_at": 1798549625,
+      "last_ok": 1798549625,
+      "fails": 0,
+      "score": 83.8,
+      "category": "general",
+      "added_by": "ai_scout_v31 (heuristic-fallback)",
+      "ai_confidence": 94,
+      "ai_reason_fa": "تایید شد: 483 کانفیگ امن، نرخ زنده 68٪ (میانه 124ms)، تنوع 316 زیرشبکه و 58٪ سرور جدید.",
+      "alive_rate": 0.686,
+      "median_rtt_ms": 124
     }
   },
   "channels": {
@@ -144,6 +256,34 @@
       "last_ok": 1798549487,
       "fails": 0,
       "score": 60.0
+    },
+    "vlessconfig": {
+      "found": 12,
+      "added_at": 1798549625,
+      "last_ok": 1798549625,
+      "fails": 0,
+      "score": 70.0
+    },
+    "v2ray_configs_pool": {
+      "found": 88,
+      "added_at": 1798549625,
+      "last_ok": 1798549625,
+      "fails": 0,
+      "score": 70.0
+    },
+    "configshub": {
+      "found": 19,
+      "added_at": 1798549625,
+      "last_ok": 1798549625,
+      "fails": 0,
+      "score": 70.0
+    },
+    "v2ray_free_conf": {
+      "found": 20,
+      "added_at": 1798549625,
+      "last_ok": 1798549625,
+      "fails": 0,
+      "score": 70.0
     }
   },
   "source_scores": {
@@ -192,5 +332,6 @@
     "https://raw.githubusercontent.com/mehrdadmb2/V2ray_Sub/main/Mix.txt": 67.5,
     "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/mini.txt": 67.5,
     "https://raw.githubusercontent.com/ts-sf/fly/main/v2": 44.7
-  }
+  },
+  "last_ai_scout": 1798549625
 }
