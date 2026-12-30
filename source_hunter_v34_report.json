@@ -1,45 +1,45 @@
 {
-  "run_at_utc": "2026-12-30 00:09 UTC",
+  "run_at_utc": "2026-12-30 07:17 UTC",
   "version": "v34-xray-reddit-portal-hunter",
   "xray_real_probe": true,
   "workers_ai_used": false,
   "vector_counts": {
-    "xray_portals_subs": 37,
+    "xray_portals_subs": 40,
     "xray_portals_direct_uris": 47,
     "reddit_urls": 0,
     "reddit_direct_uris": 0,
-    "bing_rss": 39,
+    "bing_rss": 37,
     "github_code": 0,
     "gist_search": 10,
-    "github_forks": 0,
+    "github_forks": 3,
     "huggingface": 0,
     "telegram_2hop_urls": 0,
-    "telegram_2hop_channels": 18
+    "telegram_2hop_channels": 16
   },
   "new_sources_approved": 2,
-  "new_tg_channels_approved": 0,
-  "xray_verified_configs_exported": 12,
-  "summary_fa": "شکار عمیق v34 با Xray واقعی انجام شد: +2 منبع کاملاً جدید، +0 کانال تلگرام و 12 کانفیگ تاییدشده با Xray (از جمله پرتال‌های رایگان و رددیت) به فید اضافه شد.",
+  "new_tg_channels_approved": 1,
+  "xray_verified_configs_exported": 34,
+  "summary_fa": "شکار عمیق v34 با Xray واقعی انجام شد: +2 منبع کاملاً جدید، +1 کانال تلگرام و 34 کانفیگ تاییدشده با Xray (از جمله پرتال‌های رایگان و رددیت) به فید اضافه شد.",
   "approved_sources": [
     {
-      "url": "https://gist.githubusercontent.com/554mtntjch-code/3a1a5e147050f64d72d5b8f5c6d4d61c/raw",
-      "origin": "gist_search:554mtntjch-code",
-      "category": "iran",
-      "novelty_ratio": 0.364,
-      "alive_rate": 0.5,
-      "median_delay_ms": 458,
-      "iran_score": 68.4,
-      "score": 67.3
+      "url": "https://raw.githubusercontent.com/amandagleyce03-crypto/V2c/main/top100.txt",
+      "origin": "gh_fork:amandagleyce03-crypto/V2c",
+      "category": "general",
+      "novelty_ratio": 0.89,
+      "alive_rate": 0.929,
+      "median_delay_ms": 95,
+      "iran_score": 37.7,
+      "score": 93.2
     },
     {
-      "url": "https://node.freev2raynode.com/uploads/2026/12/2-20261229.txt",
-      "origin": "portal_art:www.freev2raynode.com",
+      "url": "https://raw.githubusercontent.com/coffeetoddler/Free-v2ray-Configs/main/top100.txt",
+      "origin": "gh_fork:coffeetoddler/Free-v2ray-Configs",
       "category": "us",
-      "novelty_ratio": 0.487,
-      "alive_rate": 0.286,
-      "median_delay_ms": 304,
-      "iran_score": 43.7,
-      "score": 60.1
+      "novelty_ratio": 0.528,
+      "alive_rate": 0.929,
+      "median_delay_ms": 105,
+      "iran_score": 42.2,
+      "score": 86.6
     }
   ]
 }

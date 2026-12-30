@@ -995,6 +995,34 @@
       "added_by": "daily_harvester_v32",
       "alive_rate": 0.958,
       "median_rtt_ms": 95
+    },
+    "https://raw.githubusercontent.com/amandagleyce03-crypto/V2c/main/top100.txt": {
+      "repo": "gh_fork:amandagleyce03-crypto/V2c",
+      "found": 73,
+      "added_at": 1798615055,
+      "last_ok": 1798615055,
+      "fails": 0,
+      "score": 93.2,
+      "category": "general",
+      "added_by": "source_hunter_v34_xray_ai",
+      "novelty_ratio": 0.89,
+      "alive_rate": 0.929,
+      "median_delay_ms": 95,
+      "iran_score": 37.7
+    },
+    "https://raw.githubusercontent.com/coffeetoddler/Free-v2ray-Configs/main/top100.txt": {
+      "repo": "gh_fork:coffeetoddler/Free-v2ray-Configs",
+      "found": 89,
+      "added_at": 1798615055,
+      "last_ok": 1798615055,
+      "fails": 0,
+      "score": 86.6,
+      "category": "us",
+      "added_by": "source_hunter_v34_xray_ai",
+      "novelty_ratio": 0.528,
+      "alive_rate": 0.929,
+      "median_delay_ms": 105,
+      "iran_score": 42.2
     }
   },
   "channels": {
@@ -1060,6 +1088,13 @@
       "last_ok": 1798594332,
       "fails": 0,
       "score": 60.0
+    },
+    "V2ray_Alpha": {
+      "found": 102,
+      "added_at": 1798615055,
+      "last_ok": 1798615055,
+      "fails": 0,
+      "score": 62.9
     }
   },
   "source_scores": {
@@ -1182,11 +1217,13 @@
     "https://raw.githubusercontent.com/3000S-HTTP/sNSub/HEAD/output/configs_base64.txt": 62.9,
     "https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/split/countries/LU.txt": 92.9,
     "https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/1.2.txt": 90.0,
-    "https://raw.githubusercontent.com/CAA-Family/CAA_V2ray/main/splitted/iran-verified-base64.txt": 86.2
+    "https://raw.githubusercontent.com/CAA-Family/CAA_V2ray/main/splitted/iran-verified-base64.txt": 86.2,
+    "https://raw.githubusercontent.com/amandagleyce03-crypto/V2c/main/top100.txt": 93.2,
+    "https://raw.githubusercontent.com/coffeetoddler/Free-v2ray-Configs/main/top100.txt": 86.6
   },
   "last_ai_scout": 1798549625,
   "daily_harvester_cycle": 2,
   "last_daily_harvest": 1798612832,
-  "v34_hunter_cycle": 1,
-  "last_v34_hunter": 1798589369
+  "v34_hunter_cycle": 2,
+  "last_v34_hunter": 1798615055
 }
