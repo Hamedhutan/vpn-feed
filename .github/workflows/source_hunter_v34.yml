@@ -1,0 +1,61 @@
+name: Deep Source Hunter + Reddit + Free Xray Portals + Real Xray Probe (HUTAN v34)
+
+on:
+  schedule:
+    # اجرای خودکار هر ۶ ساعت یک‌بار
+    - cron: '45 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      focus:
+        description: 'تمرکز اختیاری جستجو (مثلاً VLESS Reality XHTTP Iran)'
+        required: false
+        default: ''
+      reddit_threads:
+        description: 'لینک‌های اختیاری تاپیک Reddit جداشده با کاما برای استخراج لینک از کامنت‌ها'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: source-hunter-v34
+  cancel-in-progress: false
+
+jobs:
+  hunt_new_sources:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download Xray-core (Linux 64-bit) for REAL End-to-End Delay Verification
+        run: |
+          mkdir -p /tmp/xray
+          curl -fsSL "https://github.com/XTLS/Xray-core/releases/download/v25.12.8/Xray-linux-64.zip" -o /tmp/xray/xray.zip
+          unzip -q -o /tmp/xray/xray.zip xray -d /tmp/xray
+          chmod +x /tmp/xray/xray
+          echo "XRAY_BIN=/tmp/xray/xray" >> $GITHUB_ENV
+
+      - name: Run Deep Source Hunter v34 (8 Vectors + Reddit + Xray Portals + Real Xray)
+        run: python3 source_hunter_v34.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          WORKER_URL: ${{ secrets.WORKER_URL }}
+          WORKER_AI_TOKEN: ${{ secrets.WORKER_AI_TOKEN }}
+          HUNTER_FOCUS: ${{ github.event.inputs.focus }}
+          REDDIT_THREADS: ${{ github.event.inputs.reddit_threads }}
+
+      - name: Commit Fresh Sources & Xray-Verified Pool
+        run: |
+          git config user.name "hutan-source-hunter[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          mkdir -p daily_feeds
+          touch discovered_sources.json sources.txt source_hunter_v34_report.json daily_feeds/ai_xray_fresh.txt
+          git add discovered_sources.json sources.txt source_hunter_v34_report.json daily_feeds/ai_xray_fresh.txt
+          if ! git diff --staged --quiet; then
+            git commit -m "Source Hunter v34: fresh Reddit/portal/multi-vector sources verified with real Xray"
+            git pull --rebase --autostash -X theirs || true
+            git push || (git pull --rebase --autostash -X theirs && git push)
+          fi
