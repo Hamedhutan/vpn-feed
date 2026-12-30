@@ -657,6 +657,20 @@
       "added_by": "daily_harvester_v32",
       "alive_rate": 1.0,
       "median_rtt_ms": 148
+    },
+    "https://node.freev2raynode.com/uploads/2026/12/2-20261229.txt": {
+      "repo": "portal_art:www.freev2raynode.com",
+      "found": 388,
+      "added_at": 1798589369,
+      "last_ok": 1798589369,
+      "fails": 0,
+      "score": 60.1,
+      "category": "us",
+      "added_by": "source_hunter_v34_xray_ai",
+      "novelty_ratio": 0.487,
+      "alive_rate": 0.286,
+      "median_delay_ms": 304,
+      "iran_score": 43.7
     }
   },
   "channels": {
@@ -801,9 +815,12 @@
     "https://raw.githubusercontent.com/heliataromi/ConfigHub/subscription/ss.txt": 71.1,
     "https://node.clashnode.cc/uploads/2026/12/0-20261228.txt": 90.3,
     "https://raw.githubusercontent.com/pekanshowroom-arch/v2ray-best10/refs/heads/main/output/sub-all-base64.txt": 83.0,
-    "https://raw.githubusercontent.com/0xAKIRAVX/DNC-VPN/main/sub-extra.txt": 91.7
+    "https://raw.githubusercontent.com/0xAKIRAVX/DNC-VPN/main/sub-extra.txt": 91.7,
+    "https://node.freev2raynode.com/uploads/2026/12/2-20261229.txt": 60.1
   },
   "last_ai_scout": 1798549625,
   "daily_harvester_cycle": 1,
-  "last_daily_harvest": 1798588179
+  "last_daily_harvest": 1798588179,
+  "v34_hunter_cycle": 1,
+  "last_v34_hunter": 1798589369
 }

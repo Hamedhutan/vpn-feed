@@ -109,3 +109,9 @@ TG:V2RootConfigPilot
 TG:Farah_VPN
 TG:meliproxyy
 # === AUTO-DAILY-HARVESTER-END ===
+
+# === AUTO-SOURCE-HUNTER-V34-START (منابع جدید کشف‌شده با Xray+AI+Reddit - دستی ویرایش نشود) ===
+# آخرین شکار منابع جدید (Xray واقعی + Reddit + پرتال‌های رایگان + AI): 2026-12-30 00:09 UTC
+IRAN:https://raw.githubusercontent.com/Hamedhutan/vpn-feed/main/daily_feeds/ai_xray_fresh.txt
+US:https://node.freev2raynode.com/uploads/2026/12/2-20261229.txt
+# === AUTO-SOURCE-HUNTER-V34-END ===
