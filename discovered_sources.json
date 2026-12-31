@@ -6,15 +6,15 @@
       "repo": "SoliSpirit/SolVPN",
       "found": 313,
       "added_at": 1798549487,
-      "last_ok": 1798711051,
+      "last_ok": 1798716520,
       "fails": 0,
       "score": 61.5
     },
     "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Protocols/shadowsocks.txt": {
       "repo": "SoliSpirit/SolVPN",
-      "found": 173,
+      "found": 174,
       "added_at": 1798549487,
-      "last_ok": 1798711051,
+      "last_ok": 1798716520,
       "fails": 0,
       "score": 47.8
     },
@@ -22,7 +22,7 @@
       "repo": "amirkma/proxykma",
       "found": 300,
       "added_at": 1798549487,
-      "last_ok": 1798711051,
+      "last_ok": 1798716520,
       "fails": 0,
       "score": 70.0
     },
@@ -30,7 +30,7 @@
       "repo": "penij/v2ray",
       "found": 30,
       "added_at": 1798549487,
-      "last_ok": 1798711051,
+      "last_ok": 1798716520,
       "fails": 0,
       "score": 62.6
     },
@@ -38,23 +38,23 @@
       "repo": "penij/v2ray",
       "found": 100,
       "added_at": 1798549487,
-      "last_ok": 1798711051,
+      "last_ok": 1798716520,
       "fails": 0,
       "score": 81.3
     },
     "https://raw.githubusercontent.com/mirrorrepomagic/free-v2ray-public-list/main/V2Ray-Config-By-EbraSha-All-Type.txt": {
       "repo": "mirrorrepomagic/free-v2ray-public-list",
-      "found": 16450,
+      "found": 12208,
       "added_at": 1798549487,
-      "last_ok": 1798711051,
+      "last_ok": 1798716520,
       "fails": 0,
       "score": 70.0
     },
     "https://raw.githubusercontent.com/mirrorrepomagic/free-v2ray-public-list/main/V2Ray-Config-By-EbraSha.txt": {
       "repo": "mirrorrepomagic/free-v2ray-public-list",
-      "found": 166,
+      "found": 154,
       "added_at": 1798549487,
-      "last_ok": 1798711051,
+      "last_ok": 1798716520,
       "fails": 0,
       "score": 67.5
     },
@@ -62,31 +62,31 @@
       "repo": "MohammadBahemmat/V2ray-Collector",
       "found": 30,
       "added_at": 1798549487,
-      "last_ok": 1798711051,
+      "last_ok": 1798716520,
       "fails": 0,
       "score": 72.9
     },
     "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/all_servers.txt": {
       "repo": "MohammadBahemmat/V2ray-Collector",
-      "found": 1078,
+      "found": 732,
       "added_at": 1798549487,
-      "last_ok": 1798711051,
+      "last_ok": 1798716520,
       "fails": 0,
       "score": 23.5
     },
     "https://raw.githubusercontent.com/rzashakeri/v2ray-configs/main/configs/all.txt": {
       "repo": "rzashakeri/v2ray-configs",
-      "found": 147,
+      "found": 138,
       "added_at": 1798549487,
-      "last_ok": 1798711051,
+      "last_ok": 1798716520,
       "fails": 0,
       "score": 73.0
     },
     "https://raw.githubusercontent.com/rzashakeri/v2ray-configs/main/configs/all_base64.txt": {
       "repo": "rzashakeri/v2ray-configs",
-      "found": 147,
+      "found": 138,
       "added_at": 1798549487,
-      "last_ok": 1798711051,
+      "last_ok": 1798716520,
       "fails": 0,
       "score": 67.5
     },
@@ -1222,10 +1222,10 @@
     },
     "https://translate.yandex.ru/translate?url=https://bitbucket.org/igareck/vpn-configs-for-russia/raw/main/Export/v2rayN_PC/BLACK_VLESS_RUS_v2rayN.txt&lang=de-de": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 150,
+      "found": 168,
       "added_at": 1798647269,
-      "last_ok": 1798685411,
-      "fails": 1,
+      "last_ok": 1798716520,
+      "fails": 0,
       "score": 67.96999999999998,
       "category": "general",
       "added_by": "daily_harvester_v32",
@@ -1839,6 +1839,20 @@
       "added_by": "daily_harvester_v32",
       "alive_rate": 0.583,
       "median_rtt_ms": 101
+    },
+    "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Splitted-By-Protocol/ss.txt": {
+      "repo": "github:barry-far/V2ray-Config (2958★) Free V2ray Configs, Updating Every 15 minutes. 🚀🌐",
+      "found": 281,
+      "added_at": 1798716520,
+      "last_ok": 1798716520,
+      "fails": 0,
+      "score": 77.0,
+      "category": "general",
+      "added_by": "ai_scout_v31 (heuristic-fallback)",
+      "ai_confidence": 94,
+      "ai_reason_fa": "تایید شد: 281 کانفیگ امن، نرخ زنده 51٪ (میانه 51ms)، تنوع 226 زیرشبکه و 63٪ سرور جدید.",
+      "alive_rate": 0.514,
+      "median_rtt_ms": 51
     }
   },
   "channels": {
@@ -2126,7 +2140,7 @@
     "https://raw.githubusercontent.com/Andrejewild/happ-v2rayng-configs/main/base64.txt": 67.5,
     "https://raw.githubusercontent.com/WLget/V2Ray_configs_64/master/ConfigSub_list.txt": 66.6
   },
-  "last_ai_scout": 1798549625,
+  "last_ai_scout": 1798716520,
   "daily_harvester_cycle": 5,
   "last_daily_harvest": 1798698969,
   "v34_hunter_cycle": 4,

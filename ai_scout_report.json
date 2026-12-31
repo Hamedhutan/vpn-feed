@@ -1,6 +1,6 @@
 {
-  "run_at_utc": "2026-12-29",
-  "timestamp": 1798549625,
+  "run_at_utc": "2026-12-31",
+  "timestamp": 1798716520,
   "plan_model": "heuristic-fallback",
   "judge_model": "heuristic-fallback",
   "queries_used": {
@@ -19,86 +19,30 @@
       "vless"
     ]
   },
-  "candidates_found": 106,
-  "candidates_probed": 8,
-  "approved_count": 8,
-  "rejected_count": 0,
+  "candidates_found": 94,
+  "candidates_probed": 2,
+  "approved_count": 1,
+  "rejected_count": 1,
   "pruned_count": 0,
-  "total_bank_sources": 23,
+  "total_bank_sources": 168,
   "approved": [
     {
-      "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs_base64.txt",
-      "category": "general",
-      "confidence": 98,
-      "secure_count": 245,
-      "alive_rate": 1.0,
-      "median_rtt_ms": 139,
-      "reason_fa": "تایید شد: 245 کانفیگ امن، نرخ زنده 100٪ (میانه 139ms)، تنوع 110 زیرشبکه و 60٪ سرور جدید."
-    },
-    {
-      "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs_plain.txt",
-      "category": "general",
-      "confidence": 98,
-      "secure_count": 245,
-      "alive_rate": 1.0,
-      "median_rtt_ms": 121,
-      "reason_fa": "تایید شد: 245 کانفیگ امن، نرخ زنده 100٪ (میانه 121ms)، تنوع 110 زیرشبکه و 60٪ سرور جدید."
-    },
-    {
-      "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt",
-      "category": "general",
-      "confidence": 98,
-      "secure_count": 245,
-      "alive_rate": 0.971,
-      "median_rtt_ms": 134,
-      "reason_fa": "تایید شد: 245 کانفیگ امن، نرخ زنده 97٪ (میانه 134ms)، تنوع 110 زیرشبکه و 60٪ سرور جدید."
-    },
-    {
-      "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt",
-      "category": "general",
-      "confidence": 98,
-      "secure_count": 48,
-      "alive_rate": 1.0,
-      "median_rtt_ms": 9,
-      "reason_fa": "تایید شد: 48 کانفیگ امن، نرخ زنده 100٪ (میانه 9ms)، تنوع 42 زیرشبکه و 54٪ سرور جدید."
-    },
-    {
-      "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_SS_WEAK_DPI_RUS.txt",
-      "category": "us",
-      "confidence": 87,
-      "secure_count": 21,
-      "alive_rate": 0.952,
-      "median_rtt_ms": 48,
-      "reason_fa": "تایید شد: 21 کانفیگ امن، نرخ زنده 95٪ (میانه 48ms)، تنوع 15 زیرشبکه و 76٪ سرور جدید."
-    },
-    {
-      "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS_mobile.txt",
-      "category": "general",
-      "confidence": 98,
-      "secure_count": 55,
-      "alive_rate": 1.0,
-      "median_rtt_ms": 14,
-      "reason_fa": "تایید شد: 55 کانفیگ امن، نرخ زنده 100٪ (میانه 14ms)، تنوع 49 زیرشبکه و 47٪ سرور جدید."
-    },
-    {
-      "url": "https://raw.githubusercontent.com/miladtahanian/Config-Collector/main/mixed_iran.txt",
-      "category": "iran",
-      "confidence": 96,
-      "secure_count": 355,
-      "alive_rate": 0.914,
-      "median_rtt_ms": 128,
-      "reason_fa": "تایید شد: 355 کانفیگ امن، نرخ زنده 91٪ (میانه 128ms)، تنوع 264 زیرشبکه و 44٪ سرور جدید."
-    },
-    {
-      "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/shadowsocks.txt",
+      "url": "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Splitted-By-Protocol/ss.txt",
       "category": "general",
       "confidence": 94,
-      "secure_count": 483,
-      "alive_rate": 0.686,
-      "median_rtt_ms": 124,
-      "reason_fa": "تایید شد: 483 کانفیگ امن، نرخ زنده 68٪ (میانه 124ms)، تنوع 316 زیرشبکه و 58٪ سرور جدید."
+      "secure_count": 281,
+      "alive_rate": 0.514,
+      "median_rtt_ms": 51,
+      "reason_fa": "تایید شد: 281 کانفیگ امن، نرخ زنده 51٪ (میانه 51ms)، تنوع 226 زیرشبکه و 63٪ سرور جدید."
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_SS+All_RUS.txt",
+      "confidence": 75,
+      "alive_rate": 0.964,
+      "reason_fa": "رد خودکار (حداقل استاندارد فنی احراز نشد: زنده 96٪، جدید 10٪)"
+    }
+  ],
   "pruned": []
 }
