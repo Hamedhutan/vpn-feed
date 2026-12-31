@@ -1,35 +1,45 @@
 {
-  "run_at_utc": "2026-12-31 07:22 UTC",
+  "run_at_utc": "2026-12-31 20:13 UTC",
   "version": "v34-xray-reddit-portal-hunter",
   "xray_real_probe": true,
   "workers_ai_used": false,
   "vector_counts": {
-    "xray_portals_subs": 32,
-    "xray_portals_direct_uris": 49,
+    "xray_portals_subs": 35,
+    "xray_portals_direct_uris": 47,
     "reddit_urls": 0,
     "reddit_direct_uris": 0,
-    "bing_rss": 37,
+    "bing_rss": 36,
     "github_code": 0,
     "gist_search": 10,
     "github_forks": 0,
     "huggingface": 0,
     "telegram_2hop_urls": 0,
-    "telegram_2hop_channels": 18
+    "telegram_2hop_channels": 21
   },
-  "new_sources_approved": 1,
+  "new_sources_approved": 2,
   "new_tg_channels_approved": 0,
-  "xray_verified_configs_exported": 45,
-  "summary_fa": "شکار عمیق v34 با Xray واقعی انجام شد: +1 منبع کاملاً جدید، +0 کانال تلگرام و 45 کانفیگ تاییدشده با Xray (از جمله پرتال‌های رایگان و رددیت) به فید اضافه شد.",
+  "xray_verified_configs_exported": 56,
+  "summary_fa": "شکار عمیق v34 با Xray واقعی انجام شد: +2 منبع کاملاً جدید، +0 کانال تلگرام و 56 کانفیگ تاییدشده با Xray (از جمله پرتال‌های رایگان و رددیت) به فید اضافه شد.",
   "approved_sources": [
     {
-      "url": "https://gist.githubusercontent.com/LeLLLLLLL/fa99c05987ef578cc40360dd3a3b4d5d/raw",
-      "origin": "gist_search:LeLLLLLLL",
+      "url": "https://gist.githubusercontent.com/OVOPONOOL/c6e861ed95838cce33df6e7a57f8ef21/raw",
+      "origin": "gist_search:OVOPONOOL",
       "category": "general",
-      "novelty_ratio": 0.475,
-      "alive_rate": 0.286,
-      "median_delay_ms": 201,
-      "iran_score": 43.6,
-      "score": 61.6
+      "novelty_ratio": 0.824,
+      "alive_rate": 0.786,
+      "median_delay_ms": 204,
+      "iran_score": 75.1,
+      "score": 92.4
+    },
+    {
+      "url": "https://gist.githubusercontent.com/OVOPONOOL/282c6b3bfb2fd7becadb8e1dde4e635d/raw",
+      "origin": "gist_search:OVOPONOOL",
+      "category": "general",
+      "novelty_ratio": 0.824,
+      "alive_rate": 0.786,
+      "median_delay_ms": 205,
+      "iran_score": 75.1,
+      "score": 92.3
     }
   ]
 }

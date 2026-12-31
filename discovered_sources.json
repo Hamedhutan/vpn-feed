@@ -2089,6 +2089,34 @@
       "last_ok": 1798738883,
       "fails": 0,
       "score": 70.0
+    },
+    "https://gist.githubusercontent.com/OVOPONOOL/c6e861ed95838cce33df6e7a57f8ef21/raw": {
+      "repo": "gist_search:OVOPONOOL",
+      "found": 68,
+      "added_at": 1798748031,
+      "last_ok": 1798748031,
+      "fails": 0,
+      "score": 92.4,
+      "category": "general",
+      "added_by": "source_hunter_v34_xray_ai",
+      "novelty_ratio": 0.824,
+      "alive_rate": 0.786,
+      "median_delay_ms": 204,
+      "iran_score": 75.1
+    },
+    "https://gist.githubusercontent.com/OVOPONOOL/282c6b3bfb2fd7becadb8e1dde4e635d/raw": {
+      "repo": "gist_search:OVOPONOOL",
+      "found": 68,
+      "added_at": 1798748031,
+      "last_ok": 1798748031,
+      "fails": 0,
+      "score": 92.3,
+      "category": "general",
+      "added_by": "source_hunter_v34_xray_ai",
+      "novelty_ratio": 0.824,
+      "alive_rate": 0.786,
+      "median_delay_ms": 205,
+      "iran_score": 75.1
     }
   },
   "channels": {
@@ -2394,11 +2422,13 @@
     "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Splitted-By-Protocol/ss.txt": 32.5,
     "https://raw.githubusercontent.com/ProblemTheCode/SylphNet-public/main/sub/sub_plain.txt": 67.5,
     "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt": 62.9,
-    "https://raw.githubusercontent.com/grisha-seleznev/free-vless-keys-russia/main/polymarket.txt": 66.8
+    "https://raw.githubusercontent.com/grisha-seleznev/free-vless-keys-russia/main/polymarket.txt": 66.8,
+    "https://gist.githubusercontent.com/OVOPONOOL/c6e861ed95838cce33df6e7a57f8ef21/raw": 92.4,
+    "https://gist.githubusercontent.com/OVOPONOOL/282c6b3bfb2fd7becadb8e1dde4e635d/raw": 92.3
   },
   "last_ai_scout": 1798716520,
   "daily_harvester_cycle": 6,
   "last_daily_harvest": 1798734527,
-  "v34_hunter_cycle": 4,
-  "last_v34_hunter": 1798701749
+  "v34_hunter_cycle": 5,
+  "last_v34_hunter": 1798748031
 }

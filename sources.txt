@@ -44,10 +44,6 @@ TG:Reality_V2ray
 
 
 
-# === AUTO-SOURCE-HUNTER-V34-START (منابع جدید کشف‌شده با Xray+AI+Reddit - دستی ویرایش نشود) ===
-# آخرین شکار منابع جدید (Xray واقعی + Reddit + پرتال‌های رایگان + AI): 2026-12-31 07:22 UTC
-IRAN:https://raw.githubusercontent.com/Hamedhutan/vpn-feed/main/daily_feeds/ai_xray_fresh.txt
-# === AUTO-SOURCE-HUNTER-V34-END ===
 
 # === AUTO-DAILY-HARVESTER-START (مدیریت خودکار روزانه - دستی ویرایش نشود) ===
 # آخرین بروزرسانی خودکار روزانه (وبسایت‌های معتبر + Clash/Sing-box + خزنده): 2026-12-31 16:28 UTC
@@ -150,3 +146,10 @@ TG:Farah_VPN
 TG:meliproxyy
 TG:meli_proxyy1
 # === AUTO-DAILY-HARVESTER-END ===
+
+# === AUTO-SOURCE-HUNTER-V34-START (منابع جدید کشف‌شده با Xray+AI+Reddit - دستی ویرایش نشود) ===
+# آخرین شکار منابع جدید (Xray واقعی + Reddit + پرتال‌های رایگان + AI): 2026-12-31 20:13 UTC
+IRAN:https://raw.githubusercontent.com/Hamedhutan/vpn-feed/main/daily_feeds/ai_xray_fresh.txt
+https://gist.githubusercontent.com/OVOPONOOL/c6e861ed95838cce33df6e7a57f8ef21/raw
+https://gist.githubusercontent.com/OVOPONOOL/282c6b3bfb2fd7becadb8e1dde4e635d/raw
+# === AUTO-SOURCE-HUNTER-V34-END ===
