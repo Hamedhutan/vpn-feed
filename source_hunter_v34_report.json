@@ -1,35 +1,24 @@
 {
-  "run_at_utc": "2027-01-01 07:38 UTC",
+  "run_at_utc": "2027-01-01 20:29 UTC",
   "version": "v34-xray-reddit-portal-hunter",
   "xray_real_probe": true,
   "workers_ai_used": false,
   "vector_counts": {
-    "xray_portals_subs": 33,
+    "xray_portals_subs": 35,
     "xray_portals_direct_uris": 42,
     "reddit_urls": 0,
     "reddit_direct_uris": 0,
-    "bing_rss": 25,
+    "bing_rss": 28,
     "github_code": 0,
     "gist_search": 10,
-    "github_forks": 1,
+    "github_forks": 0,
     "huggingface": 0,
     "telegram_2hop_urls": 0,
-    "telegram_2hop_channels": 21
+    "telegram_2hop_channels": 17
   },
-  "new_sources_approved": 1,
+  "new_sources_approved": 0,
   "new_tg_channels_approved": 0,
-  "xray_verified_configs_exported": 58,
-  "summary_fa": "شکار عمیق v34 با Xray واقعی انجام شد: +1 منبع کاملاً جدید، +0 کانال تلگرام و 58 کانفیگ تاییدشده با Xray (از جمله پرتال‌های رایگان و رددیت) به فید اضافه شد.",
-  "approved_sources": [
-    {
-      "url": "https://www.v2nodes.com/subscriptions/country/all/?key=D49804095F42B1B",
-      "origin": "portal:www.v2nodes.com",
-      "category": "gaming",
-      "novelty_ratio": 0.4,
-      "alive_rate": 0.25,
-      "median_delay_ms": 491,
-      "iran_score": 48.5,
-      "score": 54.7
-    }
-  ]
+  "xray_verified_configs_exported": 59,
+  "summary_fa": "شکار عمیق v34 با Xray واقعی انجام شد: +0 منبع کاملاً جدید، +0 کانال تلگرام و 59 کانفیگ تاییدشده با Xray (از جمله پرتال‌های رایگان و رددیت) به فید اضافه شد.",
+  "approved_sources": []
 }
