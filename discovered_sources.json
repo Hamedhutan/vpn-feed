@@ -2353,6 +2353,20 @@
       "last_ok": 1798773897,
       "fails": 0,
       "score": 70.0
+    },
+    "https://www.v2nodes.com/subscriptions/country/all/?key=D49804095F42B1B": {
+      "repo": "portal:www.v2nodes.com",
+      "found": 20,
+      "added_at": 1798789132,
+      "last_ok": 1798789132,
+      "fails": 0,
+      "score": 54.7,
+      "category": "gaming",
+      "added_by": "source_hunter_v34_xray_ai",
+      "novelty_ratio": 0.4,
+      "alive_rate": 0.25,
+      "median_delay_ms": 491,
+      "iran_score": 48.5
     }
   },
   "channels": {
@@ -2675,11 +2689,12 @@
     "https://raw.githubusercontent.com/whoahaow/rjsxrd/main/githubmirror/bypass/bypass-5.txt": 91.0,
     "https://raw.githubusercontent.com/ShatakVPN/ConfigForge-V2Ray/main/configs/bg/all.txt": 78.8,
     "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/vmess.txt": 91.5,
-    "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/all/configs.txt": 57.5
+    "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/all/configs.txt": 57.5,
+    "https://www.v2nodes.com/subscriptions/country/all/?key=D49804095F42B1B": 54.7
   },
   "last_ai_scout": 1798716520,
   "daily_harvester_cycle": 7,
   "last_daily_harvest": 1798766769,
-  "v34_hunter_cycle": 5,
-  "last_v34_hunter": 1798748031
+  "v34_hunter_cycle": 6,
+  "last_v34_hunter": 1798789132
 }
