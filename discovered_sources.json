@@ -4,9 +4,9 @@
   "urls": {
     "https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/vless": {
       "repo": "github:Leon406/SubCrawler",
-      "found": 9028,
+      "found": 5253,
       "added_at": 1798612832,
-      "last_ok": 1798899478,
+      "last_ok": 1798903499,
       "fails": 0,
       "score": 99.9,
       "category": "gaming",
@@ -16,9 +16,9 @@
     },
     "https://raw.githubusercontent.com/arg9244/V2R-Subs/HEAD/subs/1000/032.txt": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 1000,
+      "found": 809,
       "added_at": 1798588179,
-      "last_ok": 1798899478,
+      "last_ok": 1798903499,
       "fails": 0,
       "score": 99.9,
       "category": "general",
@@ -28,9 +28,9 @@
     },
     "https://raw.githubusercontent.com/0xAKIRAVX/DNC-VPN/main/sub-extra.txt": {
       "repo": "github:0xAKIRAVX/DNC-VPN",
-      "found": 328,
+      "found": 325,
       "added_at": 1798588179,
-      "last_ok": 1798899478,
+      "last_ok": 1798903499,
       "fails": 0,
       "score": 99.9,
       "category": "iran",
@@ -40,9 +40,9 @@
     },
     "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/base64/subs/sub15.txt": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 200,
+      "found": 109,
       "added_at": 1798588179,
-      "last_ok": 1798899478,
+      "last_ok": 1798903499,
       "fails": 0,
       "score": 99.9,
       "category": "general",
@@ -50,23 +50,11 @@
       "alive_rate": 0.875,
       "median_rtt_ms": 5
     },
-    "https://raw.githubusercontent.com/Argh94/V2RayAutoConfig/refs/heads/main/configs/CentralAfricanRepublic.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 198,
-      "added_at": 1798668716,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 99.1,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 1.0,
-      "median_rtt_ms": 2
-    },
     "https://gitlab.com/igareck/vpn-configs-for-russia/-/raw/main/Export/Base64/PROXIES_ONLY/BLACK_SS%2BAll_RUS_base64.txt": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 152,
+      "found": 148,
       "added_at": 1798698969,
-      "last_ok": 1798899478,
+      "last_ok": 1798903499,
       "fails": 0,
       "score": 99.9,
       "category": "general",
@@ -78,7 +66,7 @@
       "repo": "meta_dir:morpheusadam/v2ray-config",
       "found": 150,
       "added_at": 1798612832,
-      "last_ok": 1798899478,
+      "last_ok": 1798903499,
       "fails": 0,
       "score": 99.9,
       "category": "gaming",
@@ -88,9 +76,9 @@
     },
     "https://raw.githubusercontent.com/resasanian/Mirza/main/mirza-vless.txt": {
       "repo": "meta_dir:mermeroo/V2RAY-and-CLASH-Subscription-Links",
-      "found": 87,
+      "found": 70,
       "added_at": 1798612832,
-      "last_ok": 1798899478,
+      "last_ok": 1798903499,
       "fails": 0,
       "score": 99.9,
       "category": "general",
@@ -100,9 +88,9 @@
     },
     "https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/split/countries/SC.txt": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 60,
+      "found": 36,
       "added_at": 1798612832,
-      "last_ok": 1798899478,
+      "last_ok": 1798903499,
       "fails": 0,
       "score": 99.9,
       "category": "general",
@@ -112,9 +100,9 @@
     },
     "https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/sub/port_2082.txt": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 28,
+      "found": 14,
       "added_at": 1798668716,
-      "last_ok": 1798899478,
+      "last_ok": 1798903499,
       "fails": 0,
       "score": 99.9,
       "category": "general",
@@ -122,23 +110,11 @@
       "alive_rate": 1.0,
       "median_rtt_ms": 2
     },
-    "https://node.freeclashnode.com/uploads/2026/12/2-20261231.txt": {
-      "repo": "website:freeclashnode.com",
-      "found": 4052,
-      "added_at": 1798698969,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 99.7,
-      "category": "us",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 1.0,
-      "median_rtt_ms": 24
-    },
     "https://raw.githubusercontent.com/CAA-Family/CAA_V2ray/main/splitted/iran-verified.txt": {
       "repo": "github:CAA-Family/CAA_V2ray",
-      "found": 293,
+      "found": 291,
       "added_at": 1798612832,
-      "last_ok": 1798899478,
+      "last_ok": 1798903499,
       "fails": 0,
       "score": 99.9,
       "category": "iran",
@@ -146,11 +122,31 @@
       "alive_rate": 1.0,
       "median_rtt_ms": 30
     },
+    "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/grpc.txt": {
+      "repo": "happ-tmn/happ-tmn-subscriptions",
+      "found": 479,
+      "added_at": 1798549487,
+      "last_ok": 1798903499,
+      "fails": 0,
+      "score": 99.8
+    },
+    "https://node.freeclashnode.com/uploads/2026/12/2-20261231.txt": {
+      "repo": "website:freeclashnode.com",
+      "found": 3986,
+      "added_at": 1798698969,
+      "last_ok": 1798903499,
+      "fails": 0,
+      "score": 99.7,
+      "category": "us",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 1.0,
+      "median_rtt_ms": 24
+    },
     "https://raw.githubusercontent.com/TheCrowCreature/v2rayExtractor/main/vless.html": {
       "repo": "github:TheCrowCreature/v2rayExtractor",
-      "found": 13682,
+      "found": 4921,
       "added_at": 1798808025,
-      "last_ok": 1798899478,
+      "last_ok": 1798903499,
       "fails": 0,
       "score": 99.7,
       "category": "general",
@@ -158,19 +154,11 @@
       "alive_rate": 1.0,
       "median_rtt_ms": 8
     },
-    "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/grpc.txt": {
-      "repo": "happ-tmn/happ-tmn-subscriptions",
-      "found": 489,
-      "added_at": 1798549487,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 99.8
-    },
     "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/iran.txt": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 2221,
+      "found": 2072,
       "added_at": 1798841916,
-      "last_ok": 1798899478,
+      "last_ok": 1798903499,
       "fails": 0,
       "score": 99.7,
       "category": "iran",
@@ -180,9 +168,9 @@
     },
     "https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/data/githubmirror/clean/ss.txt": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 2268,
+      "found": 897,
       "added_at": 1798698969,
-      "last_ok": 1798899478,
+      "last_ok": 1798903499,
       "fails": 0,
       "score": 99.7,
       "category": "gaming",
@@ -192,9 +180,9 @@
     },
     "https://raw.githubusercontent.com/MahanKenway/Freedom-V2Ray/main/configs/mix_sub.txt": {
       "repo": "github:MahanKenway/Freedom-V2Ray",
-      "found": 1706,
+      "found": 1569,
       "added_at": 1798698969,
-      "last_ok": 1798899478,
+      "last_ok": 1798903499,
       "fails": 0,
       "score": 99.7,
       "category": "iran",
@@ -214,18 +202,6 @@
       "alive_rate": 0.958,
       "median_rtt_ms": 143
     },
-    "https://raw.githubusercontent.com/mani-moh/pattn/master/subs/countries/us_base64.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 7872,
-      "added_at": 1798841916,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 99.0,
-      "category": "us",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 1.0,
-      "median_rtt_ms": 22
-    },
     "https://raw.githubusercontent.com/arg9244/V2R-Subs/HEAD/subs/1000/012.txt": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
       "found": 1000,
@@ -237,18 +213,6 @@
       "added_by": "daily_harvester_v32",
       "alive_rate": 1.0,
       "median_rtt_ms": 10
-    },
-    "https://raw.githubusercontent.com/whoahaow/rjsxrd/main/githubmirror/bypass/bypass-8.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 104,
-      "added_at": 1798668716,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 99.0,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.958,
-      "median_rtt_ms": 66
     },
     "https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/split/datacenters/fastly.txt": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
@@ -262,6 +226,66 @@
       "alive_rate": 1.0,
       "median_rtt_ms": 8
     },
+    "https://raw.githubusercontent.com/Mai-kun/vless-sub-hub/main/docs/sub/all.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 104,
+      "added_at": 1798766769,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 99.4,
+      "category": "gaming",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.917,
+      "median_rtt_ms": 144
+    },
+    "https://raw.githubusercontent.com/Argh94/V2RayAutoConfig/refs/heads/main/configs/CentralAfricanRepublic.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 62,
+      "added_at": 1798668716,
+      "last_ok": 1798903499,
+      "fails": 0,
+      "score": 99.1,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 1.0,
+      "median_rtt_ms": 2
+    },
+    "https://raw.githubusercontent.com/sevcator/5ubscrpt10n/main/mini/m1n1-5ub-78.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 34,
+      "added_at": 1798903499,
+      "last_ok": 1798903499,
+      "fails": 0,
+      "score": 99.0,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 1.0,
+      "median_rtt_ms": 2
+    },
+    "https://raw.githubusercontent.com/mani-moh/pattn/master/subs/countries/us_base64.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 7872,
+      "added_at": 1798841916,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 99.0,
+      "category": "us",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 1.0,
+      "median_rtt_ms": 22
+    },
+    "https://raw.githubusercontent.com/whoahaow/rjsxrd/main/githubmirror/bypass/bypass-8.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 104,
+      "added_at": 1798668716,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 99.0,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.958,
+      "median_rtt_ms": 66
+    },
     "https://raw.githubusercontent.com/iloverasolalah/http-corazon/main/sub/stable-streaming.txt": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
       "found": 15,
@@ -273,6 +297,44 @@
       "added_by": "daily_harvester_v32",
       "alive_rate": 1.0,
       "median_rtt_ms": 42
+    },
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt": {
+      "repo": "github:igareck/vpn-configs-for-russia (10220★) 🗽Бесплатные и проверенные VPN/Tor конфигурации, работающие в",
+      "found": 174,
+      "added_at": 1798549625,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 99.0,
+      "category": "general",
+      "added_by": "ai_scout_v31 (heuristic-fallback)",
+      "ai_confidence": 98,
+      "ai_reason_fa": "تایید شد: 48 کانفیگ امن، نرخ زنده 100٪ (میانه 9ms)، تنوع 42 زیرشبکه و 54٪ سرور جدید.",
+      "alive_rate": 1.0,
+      "median_rtt_ms": 9
+    },
+    "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub32.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 200,
+      "added_at": 1798808025,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 98.8,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.875,
+      "median_rtt_ms": 8
+    },
+    "https://raw.githubusercontent.com/MahanKenway/Pusheen-V2Ray/main/snapshots/reachable/20260820T121825Z-1381820f08c9/all.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 250,
+      "added_at": 1798841916,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 98.8,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.958,
+      "median_rtt_ms": 2
     },
     "https://windowsclashnode.github.io/uploads/2026/12/1-20261222.txt": {
       "repo": "website:windowsclashnode.github.io",
@@ -286,17 +348,25 @@
       "alive_rate": 1.0,
       "median_rtt_ms": 58
     },
-    "https://raw.githubusercontent.com/Mai-kun/vless-sub-hub/main/docs/sub/all.txt": {
+    "https://raw.githubusercontent.com/arg9244/V2R-Subs/HEAD/subs/1000/004.txt": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 104,
+      "found": 1004,
       "added_at": 1798766769,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 99.4,
-      "category": "gaming",
+      "score": 98.6,
+      "category": "general",
       "added_by": "daily_harvester_v32",
-      "alive_rate": 0.917,
-      "median_rtt_ms": 144
+      "alive_rate": 1.0,
+      "median_rtt_ms": 155
+    },
+    "https://raw.githubusercontent.com/Mehinator/Derafsh/main/derafsh_servers.txt": {
+      "repo": "Mehinator/Derafsh",
+      "found": 498,
+      "added_at": 1798576386,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 98.4
     },
     "https://node.freeclashnode.com/uploads/2027/01/1-20270101.txt": {
       "repo": "website:freeclashnode.com",
@@ -309,18 +379,6 @@
       "added_by": "daily_harvester_v32",
       "alive_rate": 0.958,
       "median_rtt_ms": 153
-    },
-    "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub32.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 200,
-      "added_at": 1798808025,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 98.8,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.875,
-      "median_rtt_ms": 8
     },
     "https://node.clashnode.cc/uploads/2026/12/2-20261230.txt": {
       "repo": "website:clashnode.cc",
@@ -382,20 +440,6 @@
       "alive_rate": 1.0,
       "median_rtt_ms": 47
     },
-    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt": {
-      "repo": "github:igareck/vpn-configs-for-russia (10220★) 🗽Бесплатные и проверенные VPN/Tor конфигурации, работающие в",
-      "found": 174,
-      "added_at": 1798549625,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 99.0,
-      "category": "general",
-      "added_by": "ai_scout_v31 (heuristic-fallback)",
-      "ai_confidence": 98,
-      "ai_reason_fa": "تایید شد: 48 کانفیگ امن، نرخ زنده 100٪ (میانه 9ms)، تنوع 42 زیرشبکه و 54٪ سرور جدید.",
-      "alive_rate": 1.0,
-      "median_rtt_ms": 9
-    },
     "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_configs.txt": {
       "repo": "aviamastersgh/vpn-free-russia",
       "found": 500,
@@ -404,17 +448,41 @@
       "fails": 0,
       "score": 97.3
     },
-    "https://raw.githubusercontent.com/MahanKenway/Pusheen-V2Ray/main/snapshots/reachable/20260820T121825Z-1381820f08c9/all.txt": {
+    "https://raw.githubusercontent.com/ramin00542/v2ray-configs/main/output/working/all_base64.txt": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 250,
-      "added_at": 1798841916,
-      "last_ok": 1798899478,
+      "found": 454,
+      "added_at": 1798903499,
+      "last_ok": 1798903499,
       "fails": 0,
-      "score": 98.8,
+      "score": 97.2,
       "category": "general",
       "added_by": "daily_harvester_v32",
-      "alive_rate": 0.958,
-      "median_rtt_ms": 2
+      "alive_rate": 1.0,
+      "median_rtt_ms": 141
+    },
+    "https://raw.githubusercontent.com/ramin00542/v2ray-configs/main/output/best/fast_base64.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 197,
+      "added_at": 1798734527,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 97.2,
+      "category": "us",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 1.0,
+      "median_rtt_ms": 29
+    },
+    "https://raw.githubusercontent.com/VOID-Anonymity/V.O.I.D-VPN_Bypass/refs/heads/main/url_work.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 723,
+      "added_at": 1798647269,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 97.1,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 1.0,
+      "median_rtt_ms": 165
     },
     "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/Best-Results/proxies.txt": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
@@ -428,29 +496,29 @@
       "alive_rate": 1.0,
       "median_rtt_ms": 100
     },
-    "https://raw.githubusercontent.com/arg9244/V2R-Subs/HEAD/subs/1000/004.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 1004,
-      "added_at": 1798766769,
+    "https://raw.githubusercontent.com/Berlinye555/vpn-node-crawler/main/output/sub.base64": {
+      "repo": "github:Berlinye555/vpn-node-crawler",
+      "found": 600,
+      "added_at": 1798668716,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 98.6,
+      "score": 96.6,
       "category": "general",
       "added_by": "daily_harvester_v32",
-      "alive_rate": 1.0,
-      "median_rtt_ms": 155
+      "alive_rate": 0.958,
+      "median_rtt_ms": 91
     },
-    "https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/split/countries/IT.txt": {
+    "https://raw.githubusercontent.com/such757/freeip/main/output/by-country/JP.txt?v=1798033153": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 88,
-      "added_at": 1798841916,
+      "found": 93,
+      "added_at": 1798668716,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 96.0,
+      "score": 96.4,
       "category": "general",
       "added_by": "daily_harvester_v32",
       "alive_rate": 1.0,
-      "median_rtt_ms": 102
+      "median_rtt_ms": 163
     },
     "https://raw.githubusercontent.com/such757/freeip/main/output/by-country/CA.txt?v=1797512088": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
@@ -464,25 +532,29 @@
       "alive_rate": 1.0,
       "median_rtt_ms": 17
     },
-    "https://raw.githubusercontent.com/Mehinator/Derafsh/main/derafsh_servers.txt": {
-      "repo": "Mehinator/Derafsh",
-      "found": 498,
-      "added_at": 1798576386,
+    "https://raw.githubusercontent.com/whoahaow/rjsxrd/main/githubmirror/bypass/bypass-5.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 300,
+      "added_at": 1798766769,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 98.4
+      "score": 96.2,
+      "category": "gaming",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 1.0,
+      "median_rtt_ms": 148
     },
-    "https://node.freev2raynode.com/uploads/2027/01/3-20270102.txt": {
-      "repo": "website:www.freev2raynode.com",
-      "found": 120,
-      "added_at": 1798871709,
+    "https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/split/countries/IT.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 88,
+      "added_at": 1798841916,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 87.1,
+      "score": 96.0,
       "category": "general",
       "added_by": "daily_harvester_v32",
-      "alive_rate": 0.917,
-      "median_rtt_ms": 104
+      "alive_rate": 1.0,
+      "median_rtt_ms": 102
     },
     "https://raw.githubusercontent.com/amirhosseinawaw/v2ray-sub-scanner/subs/sub_base64.txt": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
@@ -516,18 +588,6 @@
       "alive_rate": 1.0,
       "median_rtt_ms": 59
     },
-    "https://raw.githubusercontent.com/ramin00542/v2ray-configs/main/output/best/fast_base64.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 197,
-      "added_at": 1798734527,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 97.2,
-      "category": "us",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 1.0,
-      "median_rtt_ms": 29
-    },
     "https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/split/countries/LU.txt": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
       "found": 14,
@@ -540,116 +600,6 @@
       "alive_rate": 1.0,
       "median_rtt_ms": 87
     },
-    "https://raw.githubusercontent.com/Berlinye555/vpn-node-crawler/main/output/sub.base64": {
-      "repo": "github:Berlinye555/vpn-node-crawler",
-      "found": 600,
-      "added_at": 1798668716,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 96.6,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.958,
-      "median_rtt_ms": 91
-    },
-    "https://raw.githubusercontent.com/such757/freeip/main/output/by-country/JP.txt?v=1798033153": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 93,
-      "added_at": 1798668716,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 96.4,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 1.0,
-      "median_rtt_ms": 163
-    },
-    "https://raw.githubusercontent.com/whoahaow/rjsxrd/main/githubmirror/bypass/bypass-5.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 300,
-      "added_at": 1798766769,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 96.2,
-      "category": "gaming",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 1.0,
-      "median_rtt_ms": 148
-    },
-    "https://node.clashnode.cc/uploads/2027/01/1-20270101.txt": {
-      "repo": "website:clashnode.cc",
-      "found": 127,
-      "added_at": 1798808025,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 94.0,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.917,
-      "median_rtt_ms": 76
-    },
-    "https://node.clashnode.cc/uploads/2026/12/1-20261229.txt": {
-      "repo": "website:clashnode.cc",
-      "found": 158,
-      "added_at": 1798647269,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 83.6,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.917,
-      "median_rtt_ms": 136
-    },
-    "https://raw.githubusercontent.com/amandagleyce03-crypto/V2c/main/top100.txt": {
-      "repo": "gh_fork:amandagleyce03-crypto/V2c",
-      "found": 100,
-      "added_at": 1798615055,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 93.2,
-      "category": "general",
-      "added_by": "source_hunter_v34_xray_ai",
-      "novelty_ratio": 0.89,
-      "alive_rate": 0.929,
-      "median_delay_ms": 95,
-      "iran_score": 37.7
-    },
-    "https://raw.githubusercontent.com/VOID-Anonymity/V.O.I.D-VPN_Bypass/refs/heads/main/url_work.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 723,
-      "added_at": 1798647269,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 97.1,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 1.0,
-      "median_rtt_ms": 165
-    },
-    "https://node.freev2raynode.com/uploads/2026/12/2-20261231.txt": {
-      "repo": "website:www.freev2raynode.com",
-      "found": 4052,
-      "added_at": 1798766769,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 92.6,
-      "category": "us",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 1.0,
-      "median_rtt_ms": 62
-    },
-    "https://raw.githubusercontent.com/ramin00542/v2ray-configs/main/output/working/countries/NL_base64.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 153,
-      "added_at": 1798841916,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 86.5,
-      "category": "gaming",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 1.0,
-      "median_rtt_ms": 91
-    },
     "https://windowsclashnode.github.io/uploads/2026/12/1-20261212.txt": {
       "repo": "website:windowsclashnode.github.io",
       "found": 235,
@@ -661,102 +611,6 @@
       "added_by": "daily_harvester_v32",
       "alive_rate": 0.917,
       "median_rtt_ms": 92
-    },
-    "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/IT.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 11,
-      "added_at": 1798698969,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 92.4,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 1.0,
-      "median_rtt_ms": 101
-    },
-    "https://node.clashnode.cc/uploads/2027/01/2-20270101.txt": {
-      "repo": "website:clashnode.cc",
-      "found": 4079,
-      "added_at": 1798808025,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 91.8,
-      "category": "us",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.958,
-      "median_rtt_ms": 56
-    },
-    "https://node.clashnode.cc/uploads/2026/12/2-20261231.txt": {
-      "repo": "website:clashnode.cc",
-      "found": 4052,
-      "added_at": 1798808025,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 91.8,
-      "category": "us",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.958,
-      "median_rtt_ms": 52
-    },
-    "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/all-base64.txt": {
-      "repo": "github:rekt0ro/ProxyRift",
-      "found": 2000,
-      "added_at": 1798766769,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 91.8,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 1.0,
-      "median_rtt_ms": 60
-    },
-    "https://node.freev2raynode.com/uploads/2026/12/3-20261205.txt": {
-      "repo": "website:www.freev2raynode.com",
-      "found": 11,
-      "added_at": 1798871709,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 89.5,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.909,
-      "median_rtt_ms": 81
-    },
-    "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/vmess.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 8191,
-      "added_at": 1798766769,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 91.5,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 1.0,
-      "median_rtt_ms": 59
-    },
-    "https://raw.githubusercontent.com/EEvanescence/4Diana/refs/heads/main/By-country/KR.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 83,
-      "added_at": 1798766769,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 94.0,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.958,
-      "median_rtt_ms": 127
-    },
-    "https://raw.githubusercontent.com/sevcator/5ubscrpt10n/main/mini/m1n1-5ub-44.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 10000,
-      "added_at": 1798871709,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 79.1,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.542,
-      "median_rtt_ms": 6
     },
     "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs_base64.txt": {
       "repo": "github:AmirVoid12/Free-Configs (1★) Free, health-checked v2ray/Xray subscriptions, rebuilt daily",
@@ -802,17 +656,41 @@
       "fails": 0,
       "score": 94.1
     },
-    "https://limilco.github.io/v2r/sub/12.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 499,
+    "https://node.clashnode.cc/uploads/2027/01/1-20270101.txt": {
+      "repo": "website:clashnode.cc",
+      "found": 127,
       "added_at": 1798808025,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 85.3,
+      "score": 94.0,
       "category": "general",
       "added_by": "daily_harvester_v32",
-      "alive_rate": 0.875,
-      "median_rtt_ms": 130
+      "alive_rate": 0.917,
+      "median_rtt_ms": 76
+    },
+    "https://raw.githubusercontent.com/EEvanescence/4Diana/refs/heads/main/By-country/KR.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 83,
+      "added_at": 1798766769,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 94.0,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.958,
+      "median_rtt_ms": 127
+    },
+    "https://node.clashnode.cc/uploads/2027/01/2-20270102.txt": {
+      "repo": "website:clashnode.cc",
+      "found": 479,
+      "added_at": 1798903499,
+      "last_ok": 1798903499,
+      "fails": 0,
+      "score": 93.8,
+      "category": "us",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 1.0,
+      "median_rtt_ms": 53
     },
     "https://raw.githubusercontent.com/such757/freeip/main/output/by-country/DE.txt?v=1797297886": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
@@ -826,6 +704,212 @@
       "alive_rate": 1.0,
       "median_rtt_ms": 90
     },
+    "https://raw.githubusercontent.com/3inker/v2ray-subscription/main/subs/all_ru.txt": {
+      "repo": "github:3inker/v2ray-subscription",
+      "found": 66,
+      "added_at": 1798612832,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 93.5,
+      "category": "gaming",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.55,
+      "median_rtt_ms": 136
+    },
+    "https://node.freeclashnode.com/uploads/2027/01/2-20270102.txt": {
+      "repo": "website:freeclashnode.com",
+      "found": 479,
+      "added_at": 1798903499,
+      "last_ok": 1798903499,
+      "fails": 0,
+      "score": 93.4,
+      "category": "us",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 1.0,
+      "median_rtt_ms": 60
+    },
+    "https://raw.githubusercontent.com/amandagleyce03-crypto/V2c/main/top100.txt": {
+      "repo": "gh_fork:amandagleyce03-crypto/V2c",
+      "found": 100,
+      "added_at": 1798615055,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 93.2,
+      "category": "general",
+      "added_by": "source_hunter_v34_xray_ai",
+      "novelty_ratio": 0.89,
+      "alive_rate": 0.929,
+      "median_delay_ms": 95,
+      "iran_score": 37.7
+    },
+    "https://node.freeclashnode.com/uploads/2027/01/1-20270102.txt": {
+      "repo": "website:freeclashnode.com",
+      "found": 60,
+      "added_at": 1798903499,
+      "last_ok": 1798903499,
+      "fails": 0,
+      "score": 93.0,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 1.0,
+      "median_rtt_ms": 228
+    },
+    "https://node.freev2raynode.com/uploads/2026/12/2-20261231.txt": {
+      "repo": "website:www.freev2raynode.com",
+      "found": 4052,
+      "added_at": 1798766769,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 92.6,
+      "category": "us",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 1.0,
+      "median_rtt_ms": 62
+    },
+    "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/IT.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 11,
+      "added_at": 1798698969,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 92.4,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 1.0,
+      "median_rtt_ms": 101
+    },
+    "https://raw.githubusercontent.com/chenzhihan1751-cyber/node-sub-zixf/main/sub/base64.txt": {
+      "repo": "github:chenzhihan1751-cyber/node-sub-zixf",
+      "found": 1560,
+      "added_at": 1798668716,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 92.0,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.833,
+      "median_rtt_ms": 90
+    },
+    "https://raw.githubusercontent.com/CNT-Cafe/Public-Configs/HEAD/%E2%9C%A7%20Public%20Configs": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 157,
+      "added_at": 1798903499,
+      "last_ok": 1798903499,
+      "fails": 0,
+      "score": 91.8,
+      "category": "gaming",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 1.0,
+      "median_rtt_ms": 141
+    },
+    "https://node.clashnode.cc/uploads/2027/01/2-20270101.txt": {
+      "repo": "website:clashnode.cc",
+      "found": 4079,
+      "added_at": 1798808025,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 91.8,
+      "category": "us",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.958,
+      "median_rtt_ms": 56
+    },
+    "https://node.clashnode.cc/uploads/2026/12/2-20261231.txt": {
+      "repo": "website:clashnode.cc",
+      "found": 4052,
+      "added_at": 1798808025,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 91.8,
+      "category": "us",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.958,
+      "median_rtt_ms": 52
+    },
+    "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/all-base64.txt": {
+      "repo": "github:rekt0ro/ProxyRift",
+      "found": 2000,
+      "added_at": 1798766769,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 91.8,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 1.0,
+      "median_rtt_ms": 60
+    },
+    "https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/split/countries/AU.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 11,
+      "added_at": 1798903499,
+      "last_ok": 1798903499,
+      "fails": 0,
+      "score": 91.7,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 1.0,
+      "median_rtt_ms": 138
+    },
+    "https://limilco.github.io/v2r/sub/1.txt#V2R-1": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 448,
+      "added_at": 1798903499,
+      "last_ok": 1798903499,
+      "fails": 0,
+      "score": 91.5,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.958,
+      "median_rtt_ms": 75
+    },
+    "https://node.clashnode.cc/uploads/2026/12/2-20261228.txt": {
+      "repo": "website:clashnode.cc",
+      "found": 480,
+      "added_at": 1798903499,
+      "last_ok": 1798903499,
+      "fails": 0,
+      "score": 91.5,
+      "category": "us",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.958,
+      "median_rtt_ms": 62
+    },
+    "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/vmess.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 8191,
+      "added_at": 1798766769,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 91.5,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 1.0,
+      "median_rtt_ms": 59
+    },
+    "https://raw.githubusercontent.com/Billow001/free-nodes-sub/HEAD/mobile_sub.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 498,
+      "added_at": 1798903499,
+      "last_ok": 1798903499,
+      "fails": 0,
+      "score": 91.4,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 1.0,
+      "median_rtt_ms": 57
+    },
+    "https://node.clashnode.cc/uploads/2026/12/1-20261228.txt": {
+      "repo": "website:clashnode.cc",
+      "found": 108,
+      "added_at": 1798903499,
+      "last_ok": 1798903499,
+      "fails": 0,
+      "score": 91.2,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.917,
+      "median_rtt_ms": 208
+    },
     "https://raw.githubusercontent.com/CAA-Family/CAA_V2ray/main/All-Configs": {
       "repo": "github:CAA-Family/CAA_V2ray",
       "found": 3379,
@@ -837,6 +921,30 @@
       "added_by": "daily_harvester_v32",
       "alive_rate": 1.0,
       "median_rtt_ms": 96
+    },
+    "https://raw.githubusercontent.com/3000S-HTTP/sNSub/HEAD/output/best59_base64.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 48,
+      "added_at": 1798903499,
+      "last_ok": 1798903499,
+      "fails": 0,
+      "score": 90.0,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 1.0,
+      "median_rtt_ms": 62
+    },
+    "https://raw.githubusercontent.com/MahanKenway/Pusheen-V2Ray/main/subscriptions/all-vless.base64": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 39,
+      "added_at": 1798903499,
+      "last_ok": 1798903499,
+      "fails": 0,
+      "score": 90.0,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.833,
+      "median_rtt_ms": 166
     },
     "https://raw.githubusercontent.com/gbcwror/v2ray-tester/HEAD/configs/ss/ss-1.txt": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
@@ -862,17 +970,17 @@
       "alive_rate": 1.0,
       "median_rtt_ms": 109
     },
-    "https://v2raytuijian.github.io/uploads/2026/12/1-20261203.txt": {
-      "repo": "website:v2raytuijian.github.io",
-      "found": 205,
+    "https://node.freev2raynode.com/uploads/2026/12/3-20261205.txt": {
+      "repo": "website:www.freev2raynode.com",
+      "found": 11,
       "added_at": 1798871709,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 70.7,
+      "score": 89.5,
       "category": "general",
       "added_by": "daily_harvester_v32",
-      "alive_rate": 0.625,
-      "median_rtt_ms": 114
+      "alive_rate": 0.909,
+      "median_rtt_ms": 81
     },
     "https://windowsclashnode.github.io/uploads/2026/12/3-20261210.txt": {
       "repo": "website:windowsclashnode.github.io",
@@ -910,17 +1018,25 @@
       "alive_rate": 0.917,
       "median_rtt_ms": 52
     },
-    "https://raw.githubusercontent.com/MahanKenway/Pusheen-V2Ray/main/subscriptions/reachable-vless.base64": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 54,
-      "added_at": 1798766769,
+    "https://raw.githubusercontent.com/Kurdeus/V2ray-Workflow/main/configs/healthy.txt": {
+      "repo": "Kurdeus/V2ray-Workflow",
+      "found": 240,
+      "added_at": 1798594332,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 81.2,
-      "category": "gaming",
+      "score": 89.3
+    },
+    "https://raw.githubusercontent.com/such757/freeip/main/output/by-country/CH.txt?v=1797387472": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 25,
+      "added_at": 1798903499,
+      "last_ok": 1798903499,
+      "fails": 0,
+      "score": 89.2,
+      "category": "general",
       "added_by": "daily_harvester_v32",
-      "alive_rate": 0.875,
-      "median_rtt_ms": 155
+      "alive_rate": 1.0,
+      "median_rtt_ms": 157
     },
     "https://windowsclashnode.github.io/uploads/2026/12/3-20261206.txt": {
       "repo": "website:windowsclashnode.github.io",
@@ -958,6 +1074,14 @@
       "alive_rate": 0.81,
       "median_rtt_ms": 228
     },
+    "https://raw.githubusercontent.com/grisha-seleznev/free-vless-keys-russia/main/polymarket.txt": {
+      "repo": "grisha-seleznev/free-vless-keys-russia",
+      "found": 47,
+      "added_at": 1798594332,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 88.6
+    },
     "https://node.clashnode.cc/uploads/2026/12/3-20261212.txt": {
       "repo": "website:clashnode.cc",
       "found": 16,
@@ -970,17 +1094,19 @@
       "alive_rate": 0.929,
       "median_rtt_ms": 147
     },
-    "https://raw.githubusercontent.com/chenzhihan1751-cyber/node-sub-zixf/main/sub/base64.txt": {
-      "repo": "github:chenzhihan1751-cyber/node-sub-zixf",
-      "found": 1560,
-      "added_at": 1798668716,
+    "https://raw.githubusercontent.com/coffeetoddler/Free-v2ray-Configs/main/top100.txt": {
+      "repo": "gh_fork:coffeetoddler/Free-v2ray-Configs",
+      "found": 100,
+      "added_at": 1798615055,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 92.0,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.833,
-      "median_rtt_ms": 90
+      "score": 88.2,
+      "category": "us",
+      "added_by": "source_hunter_v34_xray_ai",
+      "novelty_ratio": 0.528,
+      "alive_rate": 0.929,
+      "median_delay_ms": 105,
+      "iran_score": 42.2
     },
     "https://raw.githubusercontent.com/MahanKenway/Pusheen-V2Ray/main/subscriptions/all-vless.txt": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
@@ -1006,28 +1132,16 @@
       "alive_rate": 1.0,
       "median_rtt_ms": 318
     },
-    "https://node.freeclashnode.com/uploads/2027/01/0-20270102.txt": {
-      "repo": "website:freeclashnode.com",
-      "found": 391,
+    "https://node.freev2raynode.com/uploads/2027/01/3-20270102.txt": {
+      "repo": "website:www.freev2raynode.com",
+      "found": 120,
       "added_at": 1798871709,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 78.5,
+      "score": 87.1,
       "category": "general",
       "added_by": "daily_harvester_v32",
-      "alive_rate": 0.667,
-      "median_rtt_ms": 89
-    },
-    "https://windowsclashnode.github.io/uploads/2026/11/1-20261114.txt": {
-      "repo": "website:windowsclashnode.github.io",
-      "found": 140,
-      "added_at": 1798871709,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 76.6,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.667,
+      "alive_rate": 0.917,
       "median_rtt_ms": 104
     },
     "https://raw.githubusercontent.com/such757/freeip/main/output/by-country/GB.txt?v=1797297886": {
@@ -1041,6 +1155,14 @@
       "added_by": "daily_harvester_v32",
       "alive_rate": 1.0,
       "median_rtt_ms": 76
+    },
+    "https://gitlab.com/Goose959/v2ray-subs/-/raw/main/sub.txt": {
+      "repo": "gitlab:Goose959/v2ray-subs",
+      "found": 12,
+      "added_at": 1798594332,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 87.0
     },
     "https://raw.githubusercontent.com/ALIILAPRO/v2rayNG-Config/HEAD/sub.txt": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
@@ -1066,25 +1188,17 @@
       "alive_rate": 0.818,
       "median_rtt_ms": 101
     },
-    "https://raw.githubusercontent.com/6b3478/telegram-configs-collector2/main/protocols/trojan": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 2590,
-      "added_at": 1798734527,
-      "last_ok": 1798899478,
+    "https://v2raytuijian.github.io/uploads/2026/12/0-20261218.txt": {
+      "repo": "website:v2raytuijian.github.io",
+      "found": 156,
+      "added_at": 1798903499,
+      "last_ok": 1798903499,
       "fails": 0,
-      "score": 84.4,
+      "score": 86.6,
       "category": "general",
       "added_by": "daily_harvester_v32",
-      "alive_rate": 0.833,
-      "median_rtt_ms": 9
-    },
-    "https://raw.githubusercontent.com/grisha-seleznev/free-vless-keys-russia/main/polymarket.txt": {
-      "repo": "grisha-seleznev/free-vless-keys-russia",
-      "found": 47,
-      "added_at": 1798594332,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 88.6
+      "alive_rate": 0.542,
+      "median_rtt_ms": 10
     },
     "https://node.clashnode.cc/uploads/2026/12/1-20261212.txt": {
       "repo": "website:clashnode.cc",
@@ -1098,19 +1212,17 @@
       "alive_rate": 0.917,
       "median_rtt_ms": 143
     },
-    "https://raw.githubusercontent.com/coffeetoddler/Free-v2ray-Configs/main/top100.txt": {
-      "repo": "gh_fork:coffeetoddler/Free-v2ray-Configs",
-      "found": 100,
-      "added_at": 1798615055,
+    "https://raw.githubusercontent.com/ramin00542/v2ray-configs/main/output/working/countries/NL_base64.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 153,
+      "added_at": 1798841916,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 88.2,
-      "category": "us",
-      "added_by": "source_hunter_v34_xray_ai",
-      "novelty_ratio": 0.528,
-      "alive_rate": 0.929,
-      "median_delay_ms": 105,
-      "iran_score": 42.2
+      "score": 86.5,
+      "category": "gaming",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 1.0,
+      "median_rtt_ms": 91
     },
     "https://raw.githubusercontent.com/LeilaoMi/AutoMergePublicNodes-Optimized/main/output/global.txt": {
       "repo": "LeilaoMi/AutoMergePublicNodes-Optimized",
@@ -1155,32 +1267,6 @@
       "added_by": "daily_harvester_v32",
       "alive_rate": 0.929,
       "median_rtt_ms": 147
-    },
-    "https://raw.githubusercontent.com/miladtahanian/Config-Collector/main/mixed_iran.txt": {
-      "repo": "github:miladtahanian/Config-Collector (54★) V2Ray Config collector from various telegram channels",
-      "found": 382,
-      "added_at": 1798549625,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 70.4,
-      "category": "iran",
-      "added_by": "ai_scout_v31 (heuristic-fallback)",
-      "ai_confidence": 96,
-      "ai_reason_fa": "تایید شد: 355 کانفیگ امن، نرخ زنده 91٪ (میانه 128ms)، تنوع 264 زیرشبکه و 44٪ سرور جدید.",
-      "alive_rate": 0.914,
-      "median_rtt_ms": 128
-    },
-    "https://node.freev2raynode.com/uploads/2026/12/0-20261205.txt": {
-      "repo": "website:www.freev2raynode.com",
-      "found": 243,
-      "added_at": 1798871709,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 75.4,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.542,
-      "median_rtt_ms": 10
     },
     "https://raw.githubusercontent.com/such757/freeip/main/output/by-country/GB.txt?v=1797947871": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
@@ -1230,6 +1316,18 @@
       "alive_rate": 0.818,
       "median_rtt_ms": 100
     },
+    "https://limilco.github.io/v2r/sub/12.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 499,
+      "added_at": 1798808025,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 85.3,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.875,
+      "median_rtt_ms": 130
+    },
     "https://raw.githubusercontent.com/drmikecrypto/PulseConfigs/HEAD/verified/configs.txt": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
       "found": 348,
@@ -1242,41 +1340,29 @@
       "alive_rate": 1.0,
       "median_rtt_ms": 147
     },
-    "https://windowsclashnode.github.io/uploads/2026/12/1-20261227.txt": {
+    "https://windowsclashnode.github.io/uploads/2026/12/3-20261215.txt": {
       "repo": "website:windowsclashnode.github.io",
-      "found": 169,
+      "found": 14,
+      "added_at": 1798903499,
+      "last_ok": 1798903499,
+      "fails": 0,
+      "score": 84.6,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.929,
+      "median_rtt_ms": 159
+    },
+    "https://raw.githubusercontent.com/6b3478/telegram-configs-collector2/main/protocols/trojan": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 2590,
       "added_at": 1798734527,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 82.6,
+      "score": 84.4,
       "category": "general",
       "added_by": "daily_harvester_v32",
-      "alive_rate": 0.917,
-      "median_rtt_ms": 159
-    },
-    "https://raw.githubusercontent.com/3inker/v2ray-subscription/main/subs/all_ru.txt": {
-      "repo": "github:3inker/v2ray-subscription",
-      "found": 66,
-      "added_at": 1798612832,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 93.5,
-      "category": "gaming",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.55,
-      "median_rtt_ms": 136
-    },
-    "https://windowsclashnode.github.io/uploads/2026/12/1-20261224.txt": {
-      "repo": "website:windowsclashnode.github.io",
-      "found": 126,
-      "added_at": 1798668716,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 78.4,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 1.0,
-      "median_rtt_ms": 65
+      "alive_rate": 0.833,
+      "median_rtt_ms": 9
     },
     "https://v2raytuijian.github.io/uploads/2026/12/3-20261206.txt": {
       "repo": "website:v2raytuijian.github.io",
@@ -1289,6 +1375,18 @@
       "added_by": "daily_harvester_v32",
       "alive_rate": 0.909,
       "median_rtt_ms": 99
+    },
+    "https://node.clashnode.cc/uploads/2026/12/1-20261229.txt": {
+      "repo": "website:clashnode.cc",
+      "found": 158,
+      "added_at": 1798647269,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 83.6,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.917,
+      "median_rtt_ms": 136
     },
     "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/refs/heads/main/Protocols/vmess.txt": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
@@ -1312,18 +1410,6 @@
       "category": "iran",
       "added_by": "daily_harvester_v32",
       "alive_rate": 0.958,
-      "median_rtt_ms": 112
-    },
-    "https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/split/ipv4.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 9339,
-      "added_at": 1798647269,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 75.3,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.875,
       "median_rtt_ms": 112
     },
     "https://raw.githubusercontent.com/such757/freeip/main/output/by-country/JP.txt?v=1798833128": {
@@ -1362,13 +1448,109 @@
       "alive_rate": 1.0,
       "median_rtt_ms": 150
     },
-    "https://gitlab.com/Goose959/v2ray-subs/-/raw/main/sub.txt": {
-      "repo": "gitlab:Goose959/v2ray-subs",
+    "https://windowsclashnode.github.io/uploads/2026/12/1-20261227.txt": {
+      "repo": "website:windowsclashnode.github.io",
+      "found": 169,
+      "added_at": 1798734527,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 82.6,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.917,
+      "median_rtt_ms": 159
+    },
+    "https://raw.githubusercontent.com/grisha-seleznev/free-vless-keys-russia/main/keys.txt": {
+      "repo": "grisha-seleznev/free-vless-keys-russia",
       "found": 12,
       "added_at": 1798594332,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 87.0
+      "score": 82.0
+    },
+    "https://raw.githubusercontent.com/R3ZARAHIMI/tg-v2ray-configs-every2h/main/Config_no_cf.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 486,
+      "added_at": 1798903499,
+      "last_ok": 1798903499,
+      "fails": 0,
+      "score": 81.7,
+      "category": "gaming",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.75,
+      "median_rtt_ms": 62
+    },
+    "https://raw.githubusercontent.com/myominn062-svg/mk-studio-vpn-service/main/subscription.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 8634,
+      "added_at": 1798698969,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 81.7,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.792,
+      "median_rtt_ms": 51
+    },
+    "https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/split/protocols/vmess.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 714,
+      "added_at": 1798808025,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 81.7,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.958,
+      "median_rtt_ms": 149
+    },
+    "https://raw.githubusercontent.com/MahanKenway/Pusheen-V2Ray/main/subscriptions/reachable-vless.base64": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 54,
+      "added_at": 1798766769,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 81.2,
+      "category": "gaming",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.875,
+      "median_rtt_ms": 155
+    },
+    "https://raw.githubusercontent.com/noahclanman/free-xray-gcp/main/output/transports/ws_tls_base64.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 22,
+      "added_at": 1798808025,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 81.1,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.765,
+      "median_rtt_ms": 8
+    },
+    "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/vmess.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 321,
+      "added_at": 1798903499,
+      "last_ok": 1798903499,
+      "fails": 0,
+      "score": 80.0,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.833,
+      "median_rtt_ms": 106
+    },
+    "https://raw.githubusercontent.com/R3ZARAHIMI/tg-v2ray-configs-every2h/main/regions/conf-UK.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 39,
+      "added_at": 1798871709,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 79.9,
+      "category": "gaming",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.667,
+      "median_rtt_ms": 88
     },
     "https://gist.githubusercontent.com/OVOPONOOL/c6e861ed95838cce33df6e7a57f8ef21/raw": {
       "repo": "gist_search:OVOPONOOL",
@@ -1384,145 +1566,69 @@
       "median_delay_ms": 204,
       "iran_score": 75.1
     },
-    "https://node.freeclashnode.com/uploads/2026/12/2-20261209.txt": {
-      "repo": "website:freeclashnode.com",
-      "found": 69,
+    "https://raw.githubusercontent.com/sevcator/5ubscrpt10n/main/mini/m1n1-5ub-44.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 10000,
       "added_at": 1798871709,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 64.7,
-      "category": "gaming",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.708,
-      "median_rtt_ms": 27
-    },
-    "https://node.freev2raynode.com/uploads/2026/12/1-20261205.txt": {
-      "repo": "website:www.freev2raynode.com",
-      "found": 129,
-      "added_at": 1798871709,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 60.7,
+      "score": 79.1,
       "category": "general",
       "added_by": "daily_harvester_v32",
       "alive_rate": 0.542,
-      "median_rtt_ms": 102
+      "median_rtt_ms": 6
     },
-    "https://raw.githubusercontent.com/myominn062-svg/mk-studio-vpn-service/main/subscription.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 8634,
-      "added_at": 1798698969,
+    "https://raw.githubusercontent.com/homayoundehghan1356-art/vpn-auto-sub/main/subs/latest_base64.txt": {
+      "repo": "homayoundehghan1356-art/vpn-auto-sub",
+      "found": 60,
+      "added_at": 1798829979,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 81.7,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.792,
-      "median_rtt_ms": 51
+      "score": 78.9
     },
-    "https://windowsclashnode.github.io/uploads/2026/12/1-20261211.txt": {
-      "repo": "website:windowsclashnode.github.io",
-      "found": 228,
-      "added_at": 1798841916,
+    "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/main/Z.txt": {
+      "repo": "cbusifabcap/daily_free_vpn",
+      "found": 3704,
+      "added_at": 1798576386,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 56.0,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.875,
-      "median_rtt_ms": 107
+      "score": 78.9
     },
-    "https://raw.githubusercontent.com/ShatakVPN/ConfigForge-V2Ray/main/configs/bg/all.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 1599,
-      "added_at": 1798766769,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 71.3,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.958,
-      "median_rtt_ms": 150
-    },
-    "https://node.clashnode.cc/uploads/2026/12/0-20261231.txt": {
-      "repo": "website:clashnode.cc",
-      "found": 373,
-      "added_at": 1798734527,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 77.1,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.625,
-      "median_rtt_ms": 130
-    },
-    "https://raw.githubusercontent.com/noahclanman/free-xray-gcp/main/output/transports/ws_tls_base64.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 22,
-      "added_at": 1798808025,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 81.1,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.765,
-      "median_rtt_ms": 8
-    },
-    "https://raw.githubusercontent.com/R3ZARAHIMI/tg-v2ray-configs-every2h/main/regions/conf-UK.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 39,
+    "https://node.freeclashnode.com/uploads/2027/01/0-20270102.txt": {
+      "repo": "website:freeclashnode.com",
+      "found": 391,
       "added_at": 1798871709,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 79.9,
-      "category": "gaming",
+      "score": 78.5,
+      "category": "general",
       "added_by": "daily_harvester_v32",
       "alive_rate": 0.667,
-      "median_rtt_ms": 88
+      "median_rtt_ms": 89
     },
-    "https://raw.githubusercontent.com/grisha-seleznev/free-vless-keys-russia/main/keys.txt": {
-      "repo": "grisha-seleznev/free-vless-keys-russia",
-      "found": 12,
-      "added_at": 1798594332,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 82.0
-    },
-    "https://raw.githubusercontent.com/kaoxindalao/v2raycheshi/main/v2raycheshi": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 210,
-      "added_at": 1798841916,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 69.8,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.625,
-      "median_rtt_ms": 2
-    },
-    "https://windowsclashnode.github.io/uploads/2026/12/1-20261223.txt": {
+    "https://windowsclashnode.github.io/uploads/2026/12/1-20261224.txt": {
       "repo": "website:windowsclashnode.github.io",
-      "found": 172,
-      "added_at": 1798808025,
+      "found": 126,
+      "added_at": 1798668716,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 72.0,
+      "score": 78.4,
       "category": "general",
       "added_by": "daily_harvester_v32",
-      "alive_rate": 0.833,
-      "median_rtt_ms": 168
+      "alive_rate": 1.0,
+      "median_rtt_ms": 65
     },
-    "https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/split/protocols/vmess.txt": {
+    "https://raw.githubusercontent.com/myominn062-svg/mk-studio-vpn-service/main/trojan_configs.txt": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 714,
-      "added_at": 1798808025,
-      "last_ok": 1798899478,
+      "found": 337,
+      "added_at": 1798903499,
+      "last_ok": 1798903499,
       "fails": 0,
-      "score": 81.7,
+      "score": 77.9,
       "category": "general",
       "added_by": "daily_harvester_v32",
-      "alive_rate": 0.958,
-      "median_rtt_ms": 149
+      "alive_rate": 0.458,
+      "median_rtt_ms": 137
     },
     "https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Protocols/vless.txt": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
@@ -1536,6 +1642,30 @@
       "alive_rate": 0.417,
       "median_rtt_ms": 97
     },
+    "https://node.freev2raynode.com/uploads/2026/12/0-20261229.txt": {
+      "repo": "website:www.freev2raynode.com",
+      "found": 359,
+      "added_at": 1798612832,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 77.5,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.542,
+      "median_rtt_ms": 98
+    },
+    "https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-19.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 10000,
+      "added_at": 1798766769,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 77.4,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.542,
+      "median_rtt_ms": 5
+    },
     "https://windowsclashnode.github.io/uploads/2026/12/0-20261220.txt": {
       "repo": "website:windowsclashnode.github.io",
       "found": 294,
@@ -1547,6 +1677,18 @@
       "added_by": "daily_harvester_v32",
       "alive_rate": 0.458,
       "median_rtt_ms": 68
+    },
+    "https://node.clashnode.cc/uploads/2026/12/0-20261231.txt": {
+      "repo": "website:clashnode.cc",
+      "found": 373,
+      "added_at": 1798734527,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 77.1,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.625,
+      "median_rtt_ms": 130
     },
     "https://windowsclashnode.github.io/uploads/2026/12/0-20261207.txt": {
       "repo": "website:windowsclashnode.github.io",
@@ -1560,17 +1702,69 @@
       "alive_rate": 0.542,
       "median_rtt_ms": 147
     },
-    "https://raw.githubusercontent.com/10ium/ScrapeAndCategorize/refs/heads/main/output_configs/Germany.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 423,
-      "added_at": 1798808025,
+    "https://raw.githubusercontent.com/Chm0kes/ssclprlist/main/sslist.txt": {
+      "repo": "Chm0kes/ssclprlist",
+      "found": 19,
+      "added_at": 1798849834,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 70.8,
-      "category": "gaming",
+      "score": 77.1
+    },
+    "https://windowsclashnode.github.io/uploads/2026/11/1-20261114.txt": {
+      "repo": "website:windowsclashnode.github.io",
+      "found": 140,
+      "added_at": 1798871709,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 76.6,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.667,
+      "median_rtt_ms": 104
+    },
+    "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-base64.txt": {
+      "repo": "github:MustafaBaqer/VestraNet-Nodes",
+      "found": 5167,
+      "added_at": 1798588179,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 76.6,
+      "category": "iran",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.583,
+      "median_rtt_ms": 71
+    },
+    "https://raw.githubusercontent.com/aviamastersgh/vpn-configs-russia/main/configs/trojan.txt": {
+      "repo": "aviamastersgh/vpn-configs-russia",
+      "found": 133,
+      "added_at": 1798849834,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 76.4
+    },
+    "https://node.freev2raynode.com/uploads/2026/12/0-20261205.txt": {
+      "repo": "website:www.freev2raynode.com",
+      "found": 243,
+      "added_at": 1798871709,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 75.4,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.542,
+      "median_rtt_ms": 10
+    },
+    "https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/split/ipv4.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 9339,
+      "added_at": 1798647269,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 75.3,
+      "category": "general",
       "added_by": "daily_harvester_v32",
       "alive_rate": 0.875,
-      "median_rtt_ms": 133
+      "median_rtt_ms": 112
     },
     "https://gist.githubusercontent.com/OVOPONOOL/282c6b3bfb2fd7becadb8e1dde4e635d/raw": {
       "repo": "gist_search:OVOPONOOL",
@@ -1598,6 +1792,14 @@
       "alive_rate": 0.375,
       "median_rtt_ms": 95
     },
+    "https://raw.githubusercontent.com/penij/v2ray/main/PenVPNAll.txt": {
+      "repo": "penij/v2ray",
+      "found": 100,
+      "added_at": 1798549487,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 75.1
+    },
     "https://windowsclashnode.github.io/uploads/2026/12/0-20261218.txt": {
       "repo": "website:windowsclashnode.github.io",
       "found": 287,
@@ -1610,13 +1812,17 @@
       "alive_rate": 0.708,
       "median_rtt_ms": 10
     },
-    "https://raw.githubusercontent.com/Kurdeus/V2ray-Workflow/main/configs/healthy.txt": {
-      "repo": "Kurdeus/V2ray-Workflow",
-      "found": 240,
-      "added_at": 1798594332,
-      "last_ok": 1798899478,
+    "https://raw.githubusercontent.com/mahdisandughdaran-sys/vless-reality-sub/main/sub/vless-reality-b64.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 274,
+      "added_at": 1798903499,
+      "last_ok": 1798903499,
       "fails": 0,
-      "score": 89.3
+      "score": 74.8,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.333,
+      "median_rtt_ms": 189
     },
     "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_SS_WEAK_DPI_RUS.txt": {
       "repo": "github:igareck/vpn-configs-for-russia (10220★) 🗽Бесплатные и проверенные VPN/Tor конфигурации, работающие в",
@@ -1631,54 +1837,6 @@
       "ai_reason_fa": "تایید شد: 21 کانفیگ امن، نرخ زنده 95٪ (میانه 48ms)، تنوع 15 زیرشبکه و 76٪ سرور جدید.",
       "alive_rate": 0.952,
       "median_rtt_ms": 48
-    },
-    "https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/22.1.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 198,
-      "added_at": 1798871709,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 45.1,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.375,
-      "median_rtt_ms": 90
-    },
-    "https://windowsclashnode.github.io/uploads/2026/11/1-20261111.txt": {
-      "repo": "website:windowsclashnode.github.io",
-      "found": 99,
-      "added_at": 1798841916,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 62.6,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.792,
-      "median_rtt_ms": 127
-    },
-    "https://windowsclashnode.github.io/uploads/2026/11/0-20261111.txt": {
-      "repo": "website:windowsclashnode.github.io",
-      "found": 503,
-      "added_at": 1798841916,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 51.3,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.417,
-      "median_rtt_ms": 17
-    },
-    "https://node.freev2raynode.com/uploads/2026/12/0-20261229.txt": {
-      "repo": "website:www.freev2raynode.com",
-      "found": 359,
-      "added_at": 1798612832,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 77.5,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.542,
-      "median_rtt_ms": 98
     },
     "https://node.freeclashnode.com/uploads/2026/12/0-20261231.txt": {
       "repo": "website:freeclashnode.com",
@@ -1704,18 +1862,6 @@
       "alive_rate": 0.542,
       "median_rtt_ms": 3
     },
-    "https://v2raytuijian.github.io/uploads/2026/12/1-20261219.txt": {
-      "repo": "website:v2raytuijian.github.io",
-      "found": 244,
-      "added_at": 1798734527,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 70.6,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.875,
-      "median_rtt_ms": 69
-    },
     "https://node.freev2raynode.com/uploads/2026/12/0-20261230.txt": {
       "repo": "website:www.freev2raynode.com",
       "found": 367,
@@ -1736,6 +1882,42 @@
       "fails": 0,
       "score": 72.8
     },
+    "https://windowsclashnode.github.io/uploads/2026/12/2-20261218.txt": {
+      "repo": "website:windowsclashnode.github.io",
+      "found": 495,
+      "added_at": 1798698969,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 72.1,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.917,
+      "median_rtt_ms": 104
+    },
+    "https://raw.githubusercontent.com/liMilCo/v2r/main/sub/2.txt#V2R-2": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 495,
+      "added_at": 1798698969,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 72.1,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 1.0,
+      "median_rtt_ms": 82
+    },
+    "https://windowsclashnode.github.io/uploads/2026/12/1-20261223.txt": {
+      "repo": "website:windowsclashnode.github.io",
+      "found": 172,
+      "added_at": 1798808025,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 72.0,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.833,
+      "median_rtt_ms": 168
+    },
     "https://raw.githubusercontent.com/sakha1370/OpenRay/main/output/country/GB.txt": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
       "found": 750,
@@ -1747,30 +1929,6 @@
       "added_by": "daily_harvester_v32",
       "alive_rate": 0.875,
       "median_rtt_ms": 116
-    },
-    "https://v2raytuijian.github.io/uploads/2026/12/2-20261203.txt": {
-      "repo": "website:v2raytuijian.github.io",
-      "found": 61,
-      "added_at": 1798734527,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 63.1,
-      "category": "gaming",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.833,
-      "median_rtt_ms": 116
-    },
-    "https://limilco.github.io/v2r/sub/4.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 490,
-      "added_at": 1798734527,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 71.4,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 1.0,
-      "median_rtt_ms": 118
     },
     "https://v2raytuijian.github.io/uploads/2026/12/0-20261219.txt": {
       "repo": "website:v2raytuijian.github.io",
@@ -1784,29 +1942,91 @@
       "alive_rate": 0.5,
       "median_rtt_ms": 2
     },
-    "https://windowsclashnode.github.io/uploads/2026/12/2-20261218.txt": {
-      "repo": "website:windowsclashnode.github.io",
-      "found": 495,
-      "added_at": 1798698969,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 72.1,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.917,
-      "median_rtt_ms": 104
-    },
-    "https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/SoliSpirit-v2ray-configs-trojan.txt": {
+    "https://limilco.github.io/v2r/sub/4.txt": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 236,
-      "added_at": 1798612832,
+      "found": 490,
+      "added_at": 1798734527,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 65.2,
+      "score": 71.4,
       "category": "general",
       "added_by": "daily_harvester_v32",
-      "alive_rate": 0.792,
-      "median_rtt_ms": 2
+      "alive_rate": 1.0,
+      "median_rtt_ms": 118
+    },
+    "https://raw.githubusercontent.com/ShatakVPN/ConfigForge-V2Ray/main/configs/bg/all.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 1599,
+      "added_at": 1798766769,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 71.3,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.958,
+      "median_rtt_ms": 150
+    },
+    "https://raw.githubusercontent.com/10ium/ScrapeAndCategorize/refs/heads/main/output_configs/Germany.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 423,
+      "added_at": 1798808025,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 70.8,
+      "category": "gaming",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.875,
+      "median_rtt_ms": 133
+    },
+    "https://v2raytuijian.github.io/uploads/2026/12/1-20261203.txt": {
+      "repo": "website:v2raytuijian.github.io",
+      "found": 205,
+      "added_at": 1798871709,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 70.7,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.625,
+      "median_rtt_ms": 114
+    },
+    "https://v2raytuijian.github.io/uploads/2026/12/1-20261219.txt": {
+      "repo": "website:v2raytuijian.github.io",
+      "found": 244,
+      "added_at": 1798734527,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 70.6,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.875,
+      "median_rtt_ms": 69
+    },
+    "https://raw.githubusercontent.com/miladtahanian/Config-Collector/main/mixed_iran.txt": {
+      "repo": "github:miladtahanian/Config-Collector (54★) V2Ray Config collector from various telegram channels",
+      "found": 382,
+      "added_at": 1798549625,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 70.4,
+      "category": "iran",
+      "added_by": "ai_scout_v31 (heuristic-fallback)",
+      "ai_confidence": 96,
+      "ai_reason_fa": "تایید شد: 355 کانفیگ امن، نرخ زنده 91٪ (میانه 128ms)، تنوع 264 زیرشبکه و 44٪ سرور جدید.",
+      "alive_rate": 0.914,
+      "median_rtt_ms": 128
+    },
+    "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Base64/Sub25_base64.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 279,
+      "added_at": 1798903499,
+      "last_ok": 1798903499,
+      "fails": 0,
+      "score": 70.3,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.292,
+      "median_rtt_ms": 17
     },
     "https://raw.githubusercontent.com/NamiraNet/V2Configs/main/results.txt": {
       "repo": "NamiraNet/V2Configs",
@@ -1856,26 +2076,6 @@
       "fails": 0,
       "score": 70.0
     },
-    "https://raw.githubusercontent.com/fifthidea/TGConfeX/main/sub/decoded-plaintext.txt": {
-      "repo": "github:fifthidea/TGConfeX",
-      "found": 344,
-      "added_at": 1798588179,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 61.6,
-      "category": "iran",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.875,
-      "median_rtt_ms": 161
-    },
-    "https://raw.githubusercontent.com/lorenzazy7kenyon/free-vpn-subscriptions/main/output/v2ray-base64.txt": {
-      "repo": "lorenzazy7kenyon/free-vpn-subscriptions",
-      "found": 568,
-      "added_at": 1798773897,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 67.5
-    },
     "https://raw.githubusercontent.com/amirkma/proxykma/main/mix.txt": {
       "repo": "amirkma/proxykma",
       "found": 300,
@@ -1900,14 +2100,6 @@
       "fails": 0,
       "score": 70.0
     },
-    "https://raw.githubusercontent.com/aviamastersgh/vpn-configs-russia/main/configs/trojan.txt": {
-      "repo": "aviamastersgh/vpn-configs-russia",
-      "found": 133,
-      "added_at": 1798849834,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 76.4
-    },
     "https://raw.githubusercontent.com/freenodess/freenodess/main/output/nodes.txt": {
       "repo": "freenodess/freenodess",
       "found": 100,
@@ -1931,14 +2123,6 @@
       "last_ok": 1798899478,
       "fails": 0,
       "score": 70.0
-    },
-    "https://raw.githubusercontent.com/homayoundehghan1356-art/vpn-auto-sub/main/subs/latest_base64.txt": {
-      "repo": "homayoundehghan1356-art/vpn-auto-sub",
-      "found": 60,
-      "added_at": 1798829979,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 78.9
     },
     "https://raw.githubusercontent.com/Darkman822/vpn-aggregator/main/output/sub-plain.txt": {
       "repo": "Darkman822/vpn-aggregator",
@@ -1972,26 +2156,6 @@
       "fails": 0,
       "score": 70.0
     },
-    "https://raw.githubusercontent.com/Chm0kes/ssclprlist/main/sslist.txt": {
-      "repo": "Chm0kes/ssclprlist",
-      "found": 19,
-      "added_at": 1798849834,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 77.1
-    },
-    "https://raw.githubusercontent.com/alicyberrr/NoizVpn-Sub/main/output/base64.txt": {
-      "repo": "github:alicyberrr/NoizVpn-Sub",
-      "found": 1965,
-      "added_at": 1798668716,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 60.3,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.583,
-      "median_rtt_ms": 103
-    },
     "https://raw.githubusercontent.com/fifthidea/TGConfeX/main/sub/decoded-base64.txt": {
       "repo": "github:fifthidea/TGConfeX",
       "found": 344,
@@ -2003,6 +2167,18 @@
       "added_by": "daily_harvester_v32",
       "alive_rate": 0.917,
       "median_rtt_ms": 168
+    },
+    "https://raw.githubusercontent.com/kaoxindalao/v2raycheshi/main/v2raycheshi": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 210,
+      "added_at": 1798841916,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 69.8,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.625,
+      "median_rtt_ms": 2
     },
     "https://v2raytuijian.github.io/uploads/2026/12/0-20261217.txt": {
       "repo": "website:v2raytuijian.github.io",
@@ -2016,18 +2192,6 @@
       "alive_rate": 0.375,
       "median_rtt_ms": 149
     },
-    "https://windowsclashnode.github.io/uploads/2026/12/2-20261213.txt": {
-      "repo": "website:windowsclashnode.github.io",
-      "found": 235,
-      "added_at": 1798588179,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 65.6,
-      "category": "gaming",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.792,
-      "median_rtt_ms": 141
-    },
     "https://node.freev2raynode.com/uploads/2026/12/0-20261231.txt": {
       "repo": "website:www.freev2raynode.com",
       "found": 373,
@@ -2040,25 +2204,13 @@
       "alive_rate": 0.583,
       "median_rtt_ms": 101
     },
-    "https://windowsclashnode.github.io/uploads/2026/12/2-20261224.txt": {
-      "repo": "website:windowsclashnode.github.io",
-      "found": 3157,
-      "added_at": 1798698969,
+    "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/all.txt": {
+      "repo": "happ-tmn/happ-tmn-subscriptions",
+      "found": 13055,
+      "added_at": 1798549487,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 68.1,
-      "category": "us",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.917,
-      "median_rtt_ms": 58
-    },
-    "https://raw.githubusercontent.com/R3ZARAHIMI/tg-v2ray-configs-every2h/main/Config_jo.txt": {
-      "repo": "R3ZARAHIMI/tg-v2ray-configs-every2h",
-      "found": 155,
-      "added_at": 1798619526,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 45.6
+      "score": 68.4
     },
     "https://node.freev2raynode.com/uploads/2026/12/2-20261228.txt": {
       "repo": "website:www.freev2raynode.com",
@@ -2084,25 +2236,17 @@
       "alive_rate": 0.458,
       "median_rtt_ms": 92
     },
-    "https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/Splitted/80/Sub3.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 80,
-      "added_at": 1798841916,
+    "https://windowsclashnode.github.io/uploads/2026/12/2-20261224.txt": {
+      "repo": "website:windowsclashnode.github.io",
+      "found": 3157,
+      "added_at": 1798698969,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 34.7,
-      "category": "general",
+      "score": 68.1,
+      "category": "us",
       "added_by": "daily_harvester_v32",
-      "alive_rate": 0.708,
-      "median_rtt_ms": 101
-    },
-    "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/all.txt": {
-      "repo": "happ-tmn/happ-tmn-subscriptions",
-      "found": 13055,
-      "added_at": 1798549487,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 68.4
+      "alive_rate": 0.917,
+      "median_rtt_ms": 58
     },
     "https://raw.githubusercontent.com/nikita29a/FreeProxyList/refs/heads/main/mirror/18.txt": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
@@ -2116,13 +2260,13 @@
       "alive_rate": 0.583,
       "median_rtt_ms": 153
     },
-    "https://raw.githubusercontent.com/penij/v2ray/main/PenVPNAll.txt": {
-      "repo": "penij/v2ray",
-      "found": 100,
-      "added_at": 1798549487,
+    "https://raw.githubusercontent.com/lorenzazy7kenyon/free-vpn-subscriptions/main/output/v2ray-base64.txt": {
+      "repo": "lorenzazy7kenyon/free-vpn-subscriptions",
+      "found": 568,
+      "added_at": 1798773897,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 75.1
+      "score": 67.5
     },
     "https://raw.githubusercontent.com/Egor09390/v2ray-all-authors-sub/main/all_16_direct.txt": {
       "repo": "Egor09390/v2ray-all-authors-sub",
@@ -2139,14 +2283,6 @@
       "last_ok": 1798899478,
       "fails": 0,
       "score": 67.5
-    },
-    "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/main/Z.txt": {
-      "repo": "cbusifabcap/daily_free_vpn",
-      "found": 3704,
-      "added_at": 1798576386,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 78.9
     },
     "https://raw.githubusercontent.com/ProblemTheCode/SylphNet-public/main/sub/sub.txt": {
       "repo": "ProblemTheCode/SylphNet-public",
@@ -2208,14 +2344,6 @@
       "fails": 0,
       "score": 67.5
     },
-    "https://raw.githubusercontent.com/rzashakeri/v2ray-configs/main/configs/all_base64.txt": {
-      "repo": "rzashakeri/v2ray-configs",
-      "found": 117,
-      "added_at": 1798549487,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 55.6
-    },
     "https://windowsclashnode.github.io/uploads/2026/12/1-20261225.txt": {
       "repo": "website:windowsclashnode.github.io",
       "found": 133,
@@ -2276,30 +2404,6 @@
       "fails": 0,
       "score": 67.5
     },
-    "https://windowsclashnode.github.io/uploads/2026/12/0-20261206.txt": {
-      "repo": "website:windowsclashnode.github.io",
-      "found": 248,
-      "added_at": 1798668716,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 66.1,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.542,
-      "median_rtt_ms": 6
-    },
-    "https://node.clashnode.cc/uploads/2026/12/0-20261228.txt": {
-      "repo": "website:clashnode.cc",
-      "found": 345,
-      "added_at": 1798588179,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 65.1,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.75,
-      "median_rtt_ms": 152
-    },
     "https://limilco.github.io/v2r/sub/18.txt": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
       "found": 491,
@@ -2311,18 +2415,6 @@
       "added_by": "daily_harvester_v32",
       "alive_rate": 0.75,
       "median_rtt_ms": 88
-    },
-    "https://node.freeclashnode.com/uploads/2026/12/0-20261230.txt": {
-      "repo": "website:freeclashnode.com",
-      "found": 367,
-      "added_at": 1798612832,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 64.7,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.542,
-      "median_rtt_ms": 98
     },
     "https://raw.githubusercontent.com/V2RayRoot/V2RayConfig/refs/heads/main/Config/vless.txt": {
       "repo": "meta_dir:mermeroo/V2RAY-and-CLASH-Subscription-Links",
@@ -2336,41 +2428,77 @@
       "alive_rate": 0.542,
       "median_rtt_ms": 3
     },
-    "https://v2raytuijian.github.io/uploads/2026/12/2-20261211.txt": {
-      "repo": "website:v2raytuijian.github.io",
-      "found": 75,
-      "added_at": 1798808025,
+    "https://windowsclashnode.github.io/uploads/2026/12/0-20261206.txt": {
+      "repo": "website:windowsclashnode.github.io",
+      "found": 248,
+      "added_at": 1798668716,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 57.9,
-      "category": "gaming",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.708,
-      "median_rtt_ms": 147
-    },
-    "https://raw.githubusercontent.com/liMilCo/v2r/main/sub/2.txt#V2R-2": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 495,
-      "added_at": 1798698969,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 72.1,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 1.0,
-      "median_rtt_ms": 82
-    },
-    "https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-19.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 10000,
-      "added_at": 1798766769,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 77.4,
+      "score": 66.1,
       "category": "general",
       "added_by": "daily_harvester_v32",
       "alive_rate": 0.542,
-      "median_rtt_ms": 5
+      "median_rtt_ms": 6
+    },
+    "https://windowsclashnode.github.io/uploads/2026/12/2-20261213.txt": {
+      "repo": "website:windowsclashnode.github.io",
+      "found": 235,
+      "added_at": 1798588179,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 65.6,
+      "category": "gaming",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.792,
+      "median_rtt_ms": 141
+    },
+    "https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/SoliSpirit-v2ray-configs-trojan.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 236,
+      "added_at": 1798612832,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 65.2,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.792,
+      "median_rtt_ms": 2
+    },
+    "https://node.clashnode.cc/uploads/2026/12/0-20261228.txt": {
+      "repo": "website:clashnode.cc",
+      "found": 345,
+      "added_at": 1798588179,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 65.1,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.75,
+      "median_rtt_ms": 152
+    },
+    "https://node.freeclashnode.com/uploads/2026/12/2-20261209.txt": {
+      "repo": "website:freeclashnode.com",
+      "found": 69,
+      "added_at": 1798871709,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 64.7,
+      "category": "gaming",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.708,
+      "median_rtt_ms": 27
+    },
+    "https://node.freeclashnode.com/uploads/2026/12/0-20261230.txt": {
+      "repo": "website:freeclashnode.com",
+      "found": 367,
+      "added_at": 1798612832,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 64.7,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.542,
+      "median_rtt_ms": 98
     },
     "https://node.clashnode.cc/uploads/2026/12/0-20261230.txt": {
       "repo": "website:clashnode.cc",
@@ -2384,53 +2512,29 @@
       "alive_rate": 0.5,
       "median_rtt_ms": 166
     },
-    "https://raw.githubusercontent.com/fifthidea/TGConfeX/main/sub/ir-actual-base64.txt": {
-      "repo": "github:fifthidea/TGConfeX",
-      "found": 2464,
-      "added_at": 1798588179,
+    "https://raw.githubusercontent.com/Argh94/V2RayAutoConfig/refs/heads/main/configs/Finland.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 189,
+      "added_at": 1798647269,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 44.6,
-      "category": "iran",
+      "score": 63.3,
+      "category": "gaming",
       "added_by": "daily_harvester_v32",
-      "alive_rate": 0.958,
-      "median_rtt_ms": 393
+      "alive_rate": 0.25,
+      "median_rtt_ms": 165
     },
-    "https://raw.githubusercontent.com/w1770946466/Auto_proxy/refs/heads/main/Long_term_subscription2": {
-      "repo": "meta_dir:mermeroo/V2RAY-and-CLASH-Subscription-Links",
-      "found": 68,
-      "added_at": 1798808025,
+    "https://v2raytuijian.github.io/uploads/2026/12/2-20261203.txt": {
+      "repo": "website:v2raytuijian.github.io",
+      "found": 61,
+      "added_at": 1798734527,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 59.1,
-      "category": "general",
+      "score": 63.1,
+      "category": "gaming",
       "added_by": "daily_harvester_v32",
-      "alive_rate": 0.333,
-      "median_rtt_ms": 9
-    },
-    "https://raw.githubusercontent.com/V2RayRoot/V2RayConfig/refs/heads/main/Config/vmess.txt": {
-      "repo": "meta_dir:mermeroo/V2RAY-and-CLASH-Subscription-Links",
-      "found": 14,
-      "added_at": 1798871709,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 26.8,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.538,
-      "median_rtt_ms": 175
-    },
-    "https://raw.githubusercontent.com/Twiddllo/v2ray-healthcheck/main/configs/iran_unverified.txt": {
-      "repo": "github:Twiddllo/v2ray-healthcheck",
-      "found": 16493,
-      "added_at": 1798871709,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 51.6,
-      "category": "iran",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.333,
-      "median_rtt_ms": 137
+      "alive_rate": 0.833,
+      "median_rtt_ms": 116
     },
     "https://raw.githubusercontent.com/3000S-HTTP/sNSub/HEAD/output/configs_base64.txt": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
@@ -2444,6 +2548,38 @@
       "alive_rate": 0.417,
       "median_rtt_ms": 103
     },
+    "https://windowsclashnode.github.io/uploads/2026/11/1-20261111.txt": {
+      "repo": "website:windowsclashnode.github.io",
+      "found": 99,
+      "added_at": 1798841916,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 62.6,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.792,
+      "median_rtt_ms": 127
+    },
+    "https://raw.githubusercontent.com/fifthidea/TGConfeX/main/sub/decoded-plaintext.txt": {
+      "repo": "github:fifthidea/TGConfeX",
+      "found": 344,
+      "added_at": 1798588179,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 61.6,
+      "category": "iran",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.875,
+      "median_rtt_ms": 161
+    },
+    "https://raw.githubusercontent.com/penij/v2ray/main/PenVPN.txt": {
+      "repo": "penij/v2ray",
+      "found": 30,
+      "added_at": 1798549487,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 61.4
+    },
     "https://raw.githubusercontent.com/w1770946466/Auto_proxy/refs/heads/main/Long_term_subscription6": {
       "repo": "meta_dir:mermeroo/V2RAY-and-CLASH-Subscription-Links",
       "found": 66,
@@ -2456,49 +2592,41 @@
       "alive_rate": 0.417,
       "median_rtt_ms": 6
     },
-    "https://raw.githubusercontent.com/Argh94/V2RayAutoConfig/refs/heads/main/configs/Finland.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 189,
-      "added_at": 1798647269,
+    "https://node.freev2raynode.com/uploads/2026/12/1-20261205.txt": {
+      "repo": "website:www.freev2raynode.com",
+      "found": 129,
+      "added_at": 1798871709,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 63.3,
-      "category": "gaming",
+      "score": 60.7,
+      "category": "general",
       "added_by": "daily_harvester_v32",
-      "alive_rate": 0.25,
-      "median_rtt_ms": 165
+      "alive_rate": 0.542,
+      "median_rtt_ms": 102
     },
-    "https://raw.githubusercontent.com/penij/v2ray/main/PenVPN.txt": {
-      "repo": "penij/v2ray",
-      "found": 30,
-      "added_at": 1798549487,
+    "https://raw.githubusercontent.com/alicyberrr/NoizVpn-Sub/main/output/base64.txt": {
+      "repo": "github:alicyberrr/NoizVpn-Sub",
+      "found": 1965,
+      "added_at": 1798668716,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 61.4
-    },
-    "https://node.clashnode.cc/uploads/2026/12/3-20261231.txt": {
-      "repo": "website:clashnode.cc",
-      "found": 22,
-      "added_at": 1798698969,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 58.6,
-      "category": "gaming",
+      "score": 60.3,
+      "category": "general",
       "added_by": "daily_harvester_v32",
-      "alive_rate": 0.421,
-      "median_rtt_ms": 47
+      "alive_rate": 0.583,
+      "median_rtt_ms": 103
     },
-    "https://node.clashnode.cc/uploads/2027/01/3-20270101.txt": {
-      "repo": "website:clashnode.cc",
-      "found": 22,
-      "added_at": 1798808025,
+    "https://v2raytuijian.github.io/uploads/2026/11/4-20261110.txt": {
+      "repo": "website:v2raytuijian.github.io",
+      "found": 84,
+      "added_at": 1798588179,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 59.2,
-      "category": "gaming",
+      "score": 60.2,
+      "category": "general",
       "added_by": "daily_harvester_v32",
-      "alive_rate": 0.421,
-      "median_rtt_ms": 76
+      "alive_rate": 0.5,
+      "median_rtt_ms": 52
     },
     "https://node.freev2raynode.com/uploads/2026/12/2-20261229.txt": {
       "repo": "portal_art:www.freev2raynode.com",
@@ -2526,29 +2654,65 @@
       "alive_rate": 0.421,
       "median_rtt_ms": 73
     },
-    "https://windowsclashnode.github.io/uploads/2026/12/2-20261208.txt": {
-      "repo": "website:windowsclashnode.github.io",
-      "found": 94,
-      "added_at": 1798766769,
+    "https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/1.2.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 499,
+      "added_at": 1798612832,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 55.2,
+      "score": 59.6,
       "category": "general",
       "added_by": "daily_harvester_v32",
-      "alive_rate": 0.667,
-      "median_rtt_ms": 157
+      "alive_rate": 0.583,
+      "median_rtt_ms": 12
     },
-    "https://raw.githubusercontent.com/Bllare/V2ray-Configs/main/Mobinet": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 223,
+    "https://node.clashnode.cc/uploads/2027/01/3-20270101.txt": {
+      "repo": "website:clashnode.cc",
+      "found": 22,
       "added_at": 1798808025,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 51.4,
+      "score": 59.2,
+      "category": "gaming",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.421,
+      "median_rtt_ms": 76
+    },
+    "https://raw.githubusercontent.com/w1770946466/Auto_proxy/refs/heads/main/Long_term_subscription2": {
+      "repo": "meta_dir:mermeroo/V2RAY-and-CLASH-Subscription-Links",
+      "found": 68,
+      "added_at": 1798808025,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 59.1,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.333,
+      "median_rtt_ms": 9
+    },
+    "https://raw.githubusercontent.com/shabane/kamaji/master/hub/TW.txt": {
+      "repo": "meta_dir:morpheusadam/v2ray-config",
+      "found": 51,
+      "added_at": 1798903499,
+      "last_ok": 1798903499,
+      "fails": 0,
+      "score": 58.8,
       "category": "general",
       "added_by": "daily_harvester_v32",
       "alive_rate": 0.458,
-      "median_rtt_ms": 53
+      "median_rtt_ms": 537
+    },
+    "https://node.clashnode.cc/uploads/2026/12/3-20261231.txt": {
+      "repo": "website:clashnode.cc",
+      "found": 22,
+      "added_at": 1798698969,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 58.6,
+      "category": "gaming",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.421,
+      "median_rtt_ms": 47
     },
     "https://node.freeclashnode.com/uploads/2027/01/3-20270101.txt": {
       "repo": "website:freeclashnode.com",
@@ -2574,6 +2738,18 @@
       "alive_rate": 0.421,
       "median_rtt_ms": 50
     },
+    "https://v2raytuijian.github.io/uploads/2026/12/2-20261211.txt": {
+      "repo": "website:v2raytuijian.github.io",
+      "found": 75,
+      "added_at": 1798808025,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 57.9,
+      "category": "gaming",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.708,
+      "median_rtt_ms": 147
+    },
     "https://node.clashnode.cc/uploads/2026/12/3-20261228.txt": {
       "repo": "website:clashnode.cc",
       "found": 22,
@@ -2598,6 +2774,30 @@
       "alive_rate": 0.421,
       "median_rtt_ms": 47
     },
+    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/sub_en": {
+      "repo": "website:v2cross.com",
+      "found": 18,
+      "added_at": 1798841916,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 57.1,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.412,
+      "median_rtt_ms": 2
+    },
+    "https://raw.githubusercontent.com/iboxz/free-v2ray-collector/main/main/shadowsocks.txt": {
+      "repo": "meta_dir:mermeroo/V2RAY-and-CLASH-Subscription-Links",
+      "found": 58,
+      "added_at": 1798841916,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 57.0,
+      "category": "gaming",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.833,
+      "median_rtt_ms": 68
+    },
     "https://node.freev2raynode.com/uploads/2026/12/3-20261231.txt": {
       "repo": "website:www.freev2raynode.com",
       "found": 22,
@@ -2609,6 +2809,80 @@
       "added_by": "daily_harvester_v32",
       "alive_rate": 0.421,
       "median_rtt_ms": 70
+    },
+    "https://windowsclashnode.github.io/uploads/2026/12/1-20261211.txt": {
+      "repo": "website:windowsclashnode.github.io",
+      "found": 228,
+      "added_at": 1798841916,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 56.0,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.875,
+      "median_rtt_ms": 107
+    },
+    "https://raw.githubusercontent.com/rzashakeri/v2ray-configs/main/configs/all_base64.txt": {
+      "repo": "rzashakeri/v2ray-configs",
+      "found": 117,
+      "added_at": 1798549487,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 55.6
+    },
+    "https://v2raytuijian.github.io/uploads/2026/11/1-20261110.txt": {
+      "repo": "website:v2raytuijian.github.io",
+      "found": 145,
+      "added_at": 1798588179,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 55.4,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.375,
+      "median_rtt_ms": 162
+    },
+    "https://windowsclashnode.github.io/uploads/2026/12/2-20261208.txt": {
+      "repo": "website:windowsclashnode.github.io",
+      "found": 94,
+      "added_at": 1798766769,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 55.2,
+      "category": "general",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.667,
+      "median_rtt_ms": 157
+    },
+    "https://www.v2nodes.com/subscriptions/country/all/?key=D49804095F42B1B": {
+      "repo": "portal:www.v2nodes.com",
+      "found": 25,
+      "added_at": 1798789132,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 54.7,
+      "category": "gaming",
+      "added_by": "source_hunter_v34_xray_ai",
+      "novelty_ratio": 0.4,
+      "alive_rate": 0.25,
+      "median_delay_ms": 491,
+      "iran_score": 48.5
+    },
+    "https://raw.githubusercontent.com/rzashakeri/v2ray-configs/main/configs/all.txt": {
+      "repo": "rzashakeri/v2ray-configs",
+      "found": 117,
+      "added_at": 1798549487,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 53.1
+    },
+    "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Protocols/shadowsocks.txt": {
+      "repo": "SoliSpirit/SolVPN",
+      "found": 168,
+      "added_at": 1798549487,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 52.8
     },
     "https://v2raytuijian.github.io/uploads/2026/11/2-20261110.txt": {
       "repo": "website:v2raytuijian.github.io",
@@ -2634,333 +2908,83 @@
       "alive_rate": 0.333,
       "median_rtt_ms": 2
     },
-    "https://raw.githubusercontent.com/sevcator/5ubscrpt10n/main/mini/m1n1-5ub-62.txt": {
+    "https://raw.githubusercontent.com/Twiddllo/v2ray-healthcheck/main/configs/iran_unverified.txt": {
+      "repo": "github:Twiddllo/v2ray-healthcheck",
+      "found": 16493,
+      "added_at": 1798871709,
+      "last_ok": 1798899478,
+      "fails": 0,
+      "score": 51.6,
+      "category": "iran",
+      "added_by": "daily_harvester_v32",
+      "alive_rate": 0.333,
+      "median_rtt_ms": 137
+    },
+    "https://raw.githubusercontent.com/Bllare/V2ray-Configs/main/Mobinet": {
       "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 9090,
+      "found": 223,
       "added_at": 1798808025,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 33.7,
+      "score": 51.4,
       "category": "general",
       "added_by": "daily_harvester_v32",
-      "alive_rate": 0.333,
-      "median_rtt_ms": 9
+      "alive_rate": 0.458,
+      "median_rtt_ms": 53
     },
-    "https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/1.2.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 499,
-      "added_at": 1798612832,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 59.6,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.583,
-      "median_rtt_ms": 12
-    },
-    "https://www.v2nodes.com/subscriptions/country/all/?key=D49804095F42B1B": {
-      "repo": "portal:www.v2nodes.com",
-      "found": 25,
-      "added_at": 1798789132,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 54.7,
-      "category": "gaming",
-      "added_by": "source_hunter_v34_xray_ai",
-      "novelty_ratio": 0.4,
-      "alive_rate": 0.25,
-      "median_delay_ms": 491,
-      "iran_score": 48.5
-    },
-    "https://raw.githubusercontent.com/WLget/V2Ray_configs_64/master/ConfigSub_list.txt": {
-      "repo": "WLget/V2Ray_configs_64",
-      "found": 44,
-      "added_at": 1798685411,
-      "last_ok": 1798873189,
-      "fails": 1,
-      "score": 60.059999999999995
-    },
-    "https://v2raytuijian.github.io/uploads/2026/11/4-20261110.txt": {
-      "repo": "website:v2raytuijian.github.io",
-      "found": 84,
-      "added_at": 1798588179,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 60.2,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.5,
-      "median_rtt_ms": 52
-    },
-    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/sub_en": {
-      "repo": "website:v2cross.com",
-      "found": 18,
+    "https://windowsclashnode.github.io/uploads/2026/11/0-20261111.txt": {
+      "repo": "website:windowsclashnode.github.io",
+      "found": 503,
       "added_at": 1798841916,
       "last_ok": 1798899478,
       "fails": 0,
-      "score": 57.1,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.412,
-      "median_rtt_ms": 2
-    },
-    "https://raw.githubusercontent.com/Elvis-Nightingale/v2sub/HEAD/subscription.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 240,
-      "added_at": 1798698969,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 46.8,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.667,
-      "median_rtt_ms": 125
-    },
-    "https://node.freev2raynode.com/uploads/2026/12/1-20261216.txt": {
-      "repo": "website:www.freev2raynode.com",
-      "found": 177,
-      "added_at": 1798698969,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 47.8,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.917,
-      "median_rtt_ms": 141
-    },
-    "https://raw.githubusercontent.com/Argh94/Proxy-List/main/All_Config.txt": {
-      "repo": "Argh94/Proxy-List",
-      "found": 2052,
-      "added_at": 1798576386,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 51.3
-    },
-    "https://raw.githubusercontent.com/rzashakeri/v2ray-configs/main/configs/all.txt": {
-      "repo": "rzashakeri/v2ray-configs",
-      "found": 117,
-      "added_at": 1798549487,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 53.1
-    },
-    "https://raw.githubusercontent.com/shabane/kamaji/master/hub/AE.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 165,
-      "added_at": 1798766769,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 49.0,
-      "category": "gaming",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.542,
-      "median_rtt_ms": 169
-    },
-    "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Protocols/shadowsocks.txt": {
-      "repo": "SoliSpirit/SolVPN",
-      "found": 168,
-      "added_at": 1798549487,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 52.8
-    },
-    "https://v2raytuijian.github.io/uploads/2026/11/1-20261110.txt": {
-      "repo": "website:v2raytuijian.github.io",
-      "found": 145,
-      "added_at": 1798588179,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 55.4,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.375,
-      "median_rtt_ms": 162
-    },
-    "https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/4.2.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 396,
-      "added_at": 1798808025,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 50.4,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.333,
-      "median_rtt_ms": 133
-    },
-    "https://raw.githubusercontent.com/iboxz/free-v2ray-collector/main/main/shadowsocks.txt": {
-      "repo": "meta_dir:mermeroo/V2RAY-and-CLASH-Subscription-Links",
-      "found": 58,
-      "added_at": 1798841916,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 57.0,
-      "category": "gaming",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.833,
-      "median_rtt_ms": 68
-    },
-    "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/all_configs.txt": {
-      "repo": "github:SoliSpirit/v2ray-configs",
-      "found": 9072,
-      "added_at": 1798734527,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 49.2,
-      "category": "gaming",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.25,
-      "median_rtt_ms": 290
-    },
-    "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/all_servers.txt": {
-      "repo": "MohammadBahemmat/V2ray-Collector",
-      "found": 606,
-      "added_at": 1798549487,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 43.6
-    },
-    "https://translate.yandex.ru/translate?url=https://bitbucket.org/igareck/vpn-configs-for-russia/raw/main/Export/v2rayN_PC/BLACK_VLESS_RUS_v2rayN.txt&lang=de-de": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 174,
-      "added_at": 1798647269,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 47.578999999999986,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.958,
-      "median_rtt_ms": 8
-    },
-    "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/all/configs.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 9037,
-      "added_at": 1798766769,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 41.0,
-      "category": "gaming",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.542,
-      "median_rtt_ms": 99
-    },
-    "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/all_configs.txt": {
-      "repo": "SoliSpirit/SolVPN",
-      "found": 315,
-      "added_at": 1798549487,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 44.7
-    },
-    "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-base64.txt": {
-      "repo": "github:MustafaBaqer/VestraNet-Nodes",
-      "found": 5167,
-      "added_at": 1798588179,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 76.6,
-      "category": "iran",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.583,
-      "median_rtt_ms": 71
-    },
-    "https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/10ium-V2rayCollectorLite-vmess_iran.txt": {
-      "repo": "meta_dir:morpheusadam/v2ray-config",
-      "found": 572,
-      "added_at": 1798766769,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 38.6,
-      "category": "iran",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.75,
-      "median_rtt_ms": 147
-    },
-    "https://raw.githubusercontent.com/sevcator/5ubscrpt10n/main/mini/m1n1-5ub-63.txt": {
-      "repo": "meta_dir:mermeroo/V2RAY-and-CLASH-Subscription-Links",
-      "found": 9021,
-      "added_at": 1798841916,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 18.4,
+      "score": 51.3,
       "category": "general",
       "added_by": "daily_harvester_v32",
       "alive_rate": 0.417,
-      "median_rtt_ms": 82
-    },
-    "https://v2raytuijian.github.io/uploads/2026/12/2-20261202.txt": {
-      "repo": "website:v2raytuijian.github.io",
-      "found": 58,
-      "added_at": 1798698969,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 21.3,
-      "category": "gaming",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.792,
-      "median_rtt_ms": 27
-    },
-    "https://v2raytuijian.github.io/uploads/2026/11/0-20261110.txt": {
-      "repo": "website:v2raytuijian.github.io",
-      "found": 494,
-      "added_at": 1798668716,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 39.4,
-      "category": "general",
-      "added_by": "daily_harvester_v32",
-      "alive_rate": 0.417,
-      "median_rtt_ms": 2
-    },
-    "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/Tested.txt": {
-      "repo": "MohammadBahemmat/V2ray-Collector",
-      "found": 4787,
-      "added_at": 1798549487,
-      "last_ok": 1798899478,
-      "fails": 0,
-      "score": 36.3
+      "median_rtt_ms": 17
     }
   },
   "channels": {
     "V2RayRootFree": {
-      "found": 20,
+      "found": 14,
       "added_at": 1798549487,
-      "last_ok": 1798899478,
+      "last_ok": 1798903499,
       "fails": 0,
       "score": 60.0
     },
     "V2RootConfigPilot": {
-      "found": 20,
+      "found": 14,
       "added_at": 1798549487,
-      "last_ok": 1798899478,
+      "last_ok": 1798903499,
       "fails": 0,
       "score": 60.0
     },
     "Farah_VPN": {
       "found": 200,
       "added_at": 1798549487,
-      "last_ok": 1798899478,
+      "last_ok": 1798903499,
       "fails": 0,
       "score": 60.0
     },
     "vlessconfig": {
-      "found": 20,
+      "found": 19,
       "added_at": 1798549625,
-      "last_ok": 1798899478,
+      "last_ok": 1798903499,
       "fails": 0,
       "score": 70.0
     },
     "v2ray_configs_pool": {
-      "found": 88,
+      "found": 45,
       "added_at": 1798549625,
-      "last_ok": 1798899478,
+      "last_ok": 1798903499,
       "fails": 0,
       "score": 70.0
     },
     "v2ray_free_conf": {
       "found": 19,
       "added_at": 1798549625,
-      "last_ok": 1798899478,
+      "last_ok": 1798903499,
       "fails": 0,
       "score": 70.0
     },
@@ -2978,18 +3002,11 @@
       "fails": 0,
       "score": 60.0
     },
-    "V2ray_Alpha": {
-      "found": 10,
-      "added_at": 1798615055,
-      "last_ok": 1798849834,
-      "fails": 2,
-      "score": 30.820999999999994
-    },
     "ProxyMtAlpha": {
       "found": 76,
       "added_at": 1798668716,
       "last_ok": 1798873189,
-      "fails": 1,
+      "fails": 2,
       "score": 64.75
     },
     "VIPV2rayNGNP": {
@@ -3311,11 +3328,33 @@
     "https://raw.githubusercontent.com/aviamastersgh/vpn-configs-russia/main/configs/trojan.txt": 76.4,
     "https://raw.githubusercontent.com/Chm0kes/ssclprlist/main/sslist.txt": 77.1,
     "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub4.txt": 58.9,
-    "https://raw.githubusercontent.com/lorenzazy7kenyon/free-vpn-subscriptions/main/output/v2ray-base64.txt": 67.5
+    "https://raw.githubusercontent.com/lorenzazy7kenyon/free-vpn-subscriptions/main/output/v2ray-base64.txt": 67.5,
+    "https://raw.githubusercontent.com/R3ZARAHIMI/tg-v2ray-configs-every2h/main/Config_no_cf.txt": 81.7,
+    "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/vmess.txt": 80.0,
+    "https://node.clashnode.cc/uploads/2026/12/1-20261228.txt": 91.2,
+    "https://raw.githubusercontent.com/shabane/kamaji/master/hub/TW.txt": 58.8,
+    "https://raw.githubusercontent.com/ramin00542/v2ray-configs/main/output/working/all_base64.txt": 97.2,
+    "https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/split/countries/AU.txt": 91.7,
+    "https://raw.githubusercontent.com/3000S-HTTP/sNSub/HEAD/output/best59_base64.txt": 90.0,
+    "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Base64/Sub25_base64.txt": 70.3,
+    "https://raw.githubusercontent.com/CNT-Cafe/Public-Configs/HEAD/%E2%9C%A7%20Public%20Configs": 91.8,
+    "https://raw.githubusercontent.com/MahanKenway/Pusheen-V2Ray/main/subscriptions/all-vless.base64": 90.0,
+    "https://node.freeclashnode.com/uploads/2027/01/2-20270102.txt": 93.4,
+    "https://raw.githubusercontent.com/Billow001/free-nodes-sub/HEAD/mobile_sub.txt": 91.4,
+    "https://raw.githubusercontent.com/sevcator/5ubscrpt10n/main/mini/m1n1-5ub-78.txt": 99.0,
+    "https://node.clashnode.cc/uploads/2027/01/2-20270102.txt": 93.8,
+    "https://v2raytuijian.github.io/uploads/2026/12/0-20261218.txt": 86.6,
+    "https://node.freeclashnode.com/uploads/2027/01/1-20270102.txt": 93.0,
+    "https://limilco.github.io/v2r/sub/1.txt#V2R-1": 91.5,
+    "https://raw.githubusercontent.com/mahdisandughdaran-sys/vless-reality-sub/main/sub/vless-reality-b64.txt": 74.8,
+    "https://node.clashnode.cc/uploads/2026/12/2-20261228.txt": 91.5,
+    "https://windowsclashnode.github.io/uploads/2026/12/3-20261215.txt": 84.6,
+    "https://raw.githubusercontent.com/such757/freeip/main/output/by-country/CH.txt?v=1797387472": 89.2,
+    "https://raw.githubusercontent.com/myominn062-svg/mk-studio-vpn-service/main/trojan_configs.txt": 77.9
   },
   "last_ai_scout": 1798716520,
-  "daily_harvester_cycle": 10,
-  "last_daily_harvest": 1798871709,
+  "daily_harvester_cycle": 11,
+  "last_daily_harvest": 1798903499,
   "v34_hunter_cycle": 8,
   "last_v34_hunter": 1798873736
 }

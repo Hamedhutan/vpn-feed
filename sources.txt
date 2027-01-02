@@ -51,8 +51,14 @@ TG:Reality_V2ray
 
 
 
+
+# === AUTO-SOURCE-HUNTER-V34-START (منابع جدید کشف‌شده با Xray+AI+Reddit - دستی ویرایش نشود) ===
+# آخرین شکار منابع جدید (Xray واقعی + Reddit + پرتال‌های رایگان + AI): 2027-01-02 07:08 UTC
+IRAN:https://raw.githubusercontent.com/Hamedhutan/vpn-feed/main/daily_feeds/ai_xray_fresh.txt
+# === AUTO-SOURCE-HUNTER-V34-END ===
+
 # === AUTO-DAILY-HARVESTER-START (مدیریت خودکار روزانه - دستی ویرایش نشود) ===
-# آخرین بروزرسانی خودکار روزانه (وبسایت‌های معتبر + Clash/Sing-box + خزنده): 2027-01-02 06:35 UTC
+# آخرین بروزرسانی خودکار روزانه (وبسایت‌های معتبر + Clash/Sing-box + خزنده): 2027-01-02 15:24 UTC
 # --- مخازن تجمیعی و تست‌شده روزانه از وبسایت‌های معتبر جهانی ---
 IRAN:https://raw.githubusercontent.com/Hamedhutan/vpn-feed/main/daily_feeds/iran.txt
 US:https://raw.githubusercontent.com/Hamedhutan/vpn-feed/main/daily_feeds/us.txt
@@ -61,105 +67,100 @@ https://raw.githubusercontent.com/Hamedhutan/vpn-feed/main/daily_feeds/general.t
 # --- منابع تازه روزانه ایران ---
 IRAN:https://raw.githubusercontent.com/0xAKIRAVX/DNC-VPN/main/sub-extra.txt
 IRAN:https://raw.githubusercontent.com/CAA-Family/CAA_V2ray/main/splitted/iran-verified.txt
-IRAN:https://raw.githubusercontent.com/MahanKenway/Freedom-V2Ray/main/configs/mix_sub.txt
 IRAN:https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/iran.txt
+IRAN:https://raw.githubusercontent.com/MahanKenway/Freedom-V2Ray/main/configs/mix_sub.txt
 IRAN:https://raw.githubusercontent.com/0xAKIRAVX/DNC-VPN/main/sub.txt
 IRAN:https://raw.githubusercontent.com/CAA-Family/CAA_V2ray/main/splitted/iran-verified-base64.txt
-IRAN:https://raw.githubusercontent.com/miladtahanian/Config-Collector/main/mixed_iran.txt
 IRAN:https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_2.txt
-IRAN:https://raw.githubusercontent.com/fifthidea/TGConfeX/main/sub/decoded-plaintext.txt
+IRAN:https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-base64.txt
+IRAN:https://raw.githubusercontent.com/miladtahanian/Config-Collector/main/mixed_iran.txt
 IRAN:https://raw.githubusercontent.com/fifthidea/TGConfeX/main/sub/decoded-base64.txt
-IRAN:https://raw.githubusercontent.com/fifthidea/TGConfeX/main/sub/ir-actual-base64.txt
-IRAN:https://raw.githubusercontent.com/Twiddllo/v2ray-healthcheck/main/configs/iran_unverified.txt
+IRAN:https://raw.githubusercontent.com/fifthidea/TGConfeX/main/sub/decoded-plaintext.txt
 # --- منابع تازه روزانه آمریکا (AI) ---
 US:https://node.freeclashnode.com/uploads/2026/12/2-20261231.txt
-US:https://raw.githubusercontent.com/iloverasolalah/http-corazon/main/sub/stable-streaming.txt
 US:https://raw.githubusercontent.com/mani-moh/pattn/master/subs/countries/us_base64.txt
+US:https://raw.githubusercontent.com/iloverasolalah/http-corazon/main/sub/stable-streaming.txt
 US:https://node.clashnode.cc/uploads/2026/12/2-20261230.txt
 US:https://node.freev2raynode.com/uploads/2027/01/2-20270101.txt
-US:https://node.freeclashnode.com/uploads/2026/12/2-20261229.txt
 US:https://raw.githubusercontent.com/ramin00542/v2ray-configs/main/output/best/fast_base64.txt
+US:https://node.freeclashnode.com/uploads/2026/12/2-20261229.txt
+US:https://node.clashnode.cc/uploads/2027/01/2-20270102.txt
+US:https://node.freeclashnode.com/uploads/2027/01/2-20270102.txt
 US:https://node.freev2raynode.com/uploads/2026/12/2-20261231.txt
-US:https://node.clashnode.cc/uploads/2026/12/2-20261231.txt
 US:https://node.clashnode.cc/uploads/2027/01/2-20270101.txt
+US:https://node.clashnode.cc/uploads/2026/12/2-20261231.txt
+US:https://node.clashnode.cc/uploads/2026/12/2-20261228.txt
 US:https://raw.githubusercontent.com/gbcwror/v2ray-tester/HEAD/configs/ss/ss-1.txt
 US:https://raw.githubusercontent.com/coffeetoddler/Free-v2ray-Configs/main/top100.txt
 US:https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_SS_WEAK_DPI_RUS.txt
-US:https://windowsclashnode.github.io/uploads/2026/12/2-20261224.txt
 US:https://node.freev2raynode.com/uploads/2026/12/2-20261228.txt
-US:https://node.freev2raynode.com/uploads/2026/12/2-20261229.txt
+US:https://windowsclashnode.github.io/uploads/2026/12/2-20261224.txt
 # --- منابع تازه روزانه گیمینگ اروپا ---
 GAME:https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/vless
 GAME:https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/29.txt
 GAME:https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/data/githubmirror/clean/ss.txt
 GAME:https://raw.githubusercontent.com/Mai-kun/vless-sub-hub/main/docs/sub/all.txt
 GAME:https://raw.githubusercontent.com/whoahaow/rjsxrd/main/githubmirror/bypass/bypass-5.txt
-GAME:https://raw.githubusercontent.com/ramin00542/v2ray-configs/main/output/working/countries/NL_base64.txt
 GAME:https://raw.githubusercontent.com/such757/freeip/main/output/by-country/DE.txt?v=1797297886
+GAME:https://raw.githubusercontent.com/3inker/v2ray-subscription/main/subs/all_ru.txt
+GAME:https://raw.githubusercontent.com/CNT-Cafe/Public-Configs/HEAD/%E2%9C%A7%20Public%20Configs
 GAME:https://raw.githubusercontent.com/CAA-Family/CAA_V2ray/main/All-Configs
-GAME:https://raw.githubusercontent.com/MahanKenway/Pusheen-V2Ray/main/subscriptions/reachable-vless.base64
 GAME:https://raw.githubusercontent.com/such757/freeip/main/output/by-country/FR.txt?v=1798289701
 GAME:https://raw.githubusercontent.com/qubertuwu/whitelist/main/list.txt
-GAME:https://raw.githubusercontent.com/kouroshasli/sub/main/sub.txt
 GAME:https://raw.githubusercontent.com/MahanKenway/Pusheen-V2Ray/main/subscriptions/all-vless.txt
+GAME:https://raw.githubusercontent.com/kouroshasli/sub/main/sub.txt
 GAME:https://raw.githubusercontent.com/such757/freeip/main/output/by-country/GB.txt?v=1797297886
+GAME:https://raw.githubusercontent.com/ramin00542/v2ray-configs/main/output/working/countries/NL_base64.txt
 GAME:https://raw.githubusercontent.com/such757/freeip/main/output/by-country/GB.txt?v=1797947871
-GAME:https://raw.githubusercontent.com/3inker/v2ray-subscription/main/subs/all_ru.txt
-GAME:https://node.freeclashnode.com/uploads/2026/12/2-20261209.txt
-GAME:https://raw.githubusercontent.com/R3ZARAHIMI/tg-v2ray-configs-every2h/main/regions/conf-UK.txt
+GAME:https://raw.githubusercontent.com/R3ZARAHIMI/tg-v2ray-configs-every2h/main/Config_no_cf.txt
+GAME:https://raw.githubusercontent.com/MahanKenway/Pusheen-V2Ray/main/subscriptions/reachable-vless.base64
 # --- منابع تازه روزانه عمومی ---
-https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/base64/subs/sub15.txt
 https://raw.githubusercontent.com/arg9244/V2R-Subs/HEAD/subs/1000/032.txt
-https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/split/countries/SC.txt
-https://raw.githubusercontent.com/resasanian/Mirza/main/mirza-vless.txt
-https://raw.githubusercontent.com/Argh94/V2RayAutoConfig/refs/heads/main/configs/CentralAfricanRepublic.txt
+https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/base64/subs/sub15.txt
 https://gitlab.com/igareck/vpn-configs-for-russia/-/raw/main/Export/Base64/PROXIES_ONLY/BLACK_SS%2BAll_RUS_base64.txt
+https://raw.githubusercontent.com/resasanian/Mirza/main/mirza-vless.txt
+https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/split/countries/SC.txt
 https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/sub/port_2082.txt
 https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/grpc.txt
 https://raw.githubusercontent.com/TheCrowCreature/v2rayExtractor/main/vless.html
 https://node.freev2raynode.com/uploads/2026/12/1-20261230.txt
 https://raw.githubusercontent.com/arg9244/V2R-Subs/HEAD/subs/1000/012.txt
 https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/split/datacenters/fastly.txt
+https://raw.githubusercontent.com/Argh94/V2RayAutoConfig/refs/heads/main/configs/CentralAfricanRepublic.txt
+https://raw.githubusercontent.com/sevcator/5ubscrpt10n/main/mini/m1n1-5ub-78.txt
 https://raw.githubusercontent.com/whoahaow/rjsxrd/main/githubmirror/bypass/bypass-8.txt
-https://windowsclashnode.github.io/uploads/2026/12/1-20261222.txt
-https://node.freeclashnode.com/uploads/2027/01/1-20270101.txt
+https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt
 https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub32.txt
+https://raw.githubusercontent.com/MahanKenway/Pusheen-V2Ray/main/snapshots/reachable/20260820T121825Z-1381820f08c9/all.txt
+https://windowsclashnode.github.io/uploads/2026/12/1-20261222.txt
+https://raw.githubusercontent.com/arg9244/V2R-Subs/HEAD/subs/1000/004.txt
+https://raw.githubusercontent.com/Mehinator/Derafsh/main/derafsh_servers.txt
+https://node.freeclashnode.com/uploads/2027/01/1-20270101.txt
 https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/secure/configs_base64.txt
 https://raw.githubusercontent.com/MahanKenway/Freedom-V2Ray/HEAD/configs/trojan_sub.txt
-https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt
 https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_configs.txt
-https://raw.githubusercontent.com/MahanKenway/Pusheen-V2Ray/main/snapshots/reachable/20260820T121825Z-1381820f08c9/all.txt
+https://raw.githubusercontent.com/ramin00542/v2ray-configs/main/output/working/all_base64.txt
+https://raw.githubusercontent.com/VOID-Anonymity/V.O.I.D-VPN_Bypass/refs/heads/main/url_work.txt
 https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/Best-Results/proxies.txt
-https://raw.githubusercontent.com/arg9244/V2R-Subs/HEAD/subs/1000/004.txt
-https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/split/countries/IT.txt
+https://raw.githubusercontent.com/Berlinye555/vpn-node-crawler/main/output/sub.base64
+https://raw.githubusercontent.com/such757/freeip/main/output/by-country/JP.txt?v=1798033153
 https://raw.githubusercontent.com/such757/freeip/main/output/by-country/CA.txt?v=1797512088
-https://raw.githubusercontent.com/Mehinator/Derafsh/main/derafsh_servers.txt
-https://node.freev2raynode.com/uploads/2027/01/3-20270102.txt
+https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/split/countries/IT.txt
 https://raw.githubusercontent.com/amirhosseinawaw/v2ray-sub-scanner/subs/sub_base64.txt
 https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/all_configs.txt
 https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/split/countries/LU.txt
-https://raw.githubusercontent.com/Berlinye555/vpn-node-crawler/main/output/sub.base64
-https://raw.githubusercontent.com/such757/freeip/main/output/by-country/JP.txt?v=1798033153
-https://node.clashnode.cc/uploads/2027/01/1-20270101.txt
-https://node.clashnode.cc/uploads/2026/12/1-20261229.txt
-https://raw.githubusercontent.com/amandagleyce03-crypto/V2c/main/top100.txt
-https://raw.githubusercontent.com/VOID-Anonymity/V.O.I.D-VPN_Bypass/refs/heads/main/url_work.txt
 https://windowsclashnode.github.io/uploads/2026/12/1-20261212.txt
-https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/countries/IPv4/IT.txt
-https://node.freev2raynode.com/uploads/2026/12/3-20261205.txt
-https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/all-base64.txt
+https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs_base64.txt
+https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS_mobile.txt
+https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/top100.txt
+https://raw.githubusercontent.com/Andrejewild/hiddify-singbox-configs-ru/main/base64.txt
+https://node.clashnode.cc/uploads/2027/01/1-20270101.txt
 # --- کانال‌های تازه روزانه تلگرام ---
-TG:ProxyMtAlpha
 TG:v2ray_configs_pool
-TG:V2ray_Alpha
 TG:V2RayRootFree
 TG:V2RootConfigPilot
 TG:Farah_VPN
 TG:meliproxyy
 TG:meli_proxyy1
+TG:VIPV2rayNGNP
 # === AUTO-DAILY-HARVESTER-END ===
-
-# === AUTO-SOURCE-HUNTER-V34-START (منابع جدید کشف‌شده با Xray+AI+Reddit - دستی ویرایش نشود) ===
-# آخرین شکار منابع جدید (Xray واقعی + Reddit + پرتال‌های رایگان + AI): 2027-01-02 07:08 UTC
-IRAN:https://raw.githubusercontent.com/Hamedhutan/vpn-feed/main/daily_feeds/ai_xray_fresh.txt
-# === AUTO-SOURCE-HUNTER-V34-END ===
