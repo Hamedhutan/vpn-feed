@@ -1,24 +1,35 @@
 {
-  "run_at_utc": "2027-01-01 20:29 UTC",
+  "run_at_utc": "2027-01-02 07:08 UTC",
   "version": "v34-xray-reddit-portal-hunter",
   "xray_real_probe": true,
   "workers_ai_used": false,
   "vector_counts": {
-    "xray_portals_subs": 35,
+    "xray_portals_subs": 29,
     "xray_portals_direct_uris": 42,
     "reddit_urls": 0,
     "reddit_direct_uris": 0,
-    "bing_rss": 28,
+    "bing_rss": 40,
     "github_code": 0,
     "gist_search": 10,
     "github_forks": 0,
     "huggingface": 0,
     "telegram_2hop_urls": 0,
-    "telegram_2hop_channels": 17
+    "telegram_2hop_channels": 16
   },
-  "new_sources_approved": 0,
+  "new_sources_approved": 1,
   "new_tg_channels_approved": 0,
-  "xray_verified_configs_exported": 59,
-  "summary_fa": "شکار عمیق v34 با Xray واقعی انجام شد: +0 منبع کاملاً جدید، +0 کانال تلگرام و 59 کانفیگ تاییدشده با Xray (از جمله پرتال‌های رایگان و رددیت) به فید اضافه شد.",
-  "approved_sources": []
+  "xray_verified_configs_exported": 66,
+  "summary_fa": "شکار عمیق v34 با Xray واقعی انجام شد: +1 منبع کاملاً جدید، +0 کانال تلگرام و 66 کانفیگ تاییدشده با Xray (از جمله پرتال‌های رایگان و رددیت) به فید اضافه شد.",
+  "approved_sources": [
+    {
+      "url": "https://gist.githubusercontent.com/LeLLLLLLL/fa99c05987ef578cc40360dd3a3b4d5d/raw",
+      "origin": "gist_search:LeLLLLLLL",
+      "category": "general",
+      "novelty_ratio": 0.545,
+      "alive_rate": 0.5,
+      "median_delay_ms": 273,
+      "iran_score": 43.5,
+      "score": 69.2
+    }
+  ]
 }
